@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الخط الزمني للعالم الإسلامي — الدول والحكّام والعلماء (١–١٣٤٢ هـ)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#2b2620; --ink2:#5c5344; --paper:#f6f1e4; --card:#fffdf7; --line:#e2d9c4;
+  --p1:#146b3f; --p1s:#e7f1ea;
+  --p2:#4a7fa5; --p2s:#eaf1f6;
+  --p3:#a8770e; --p3s:#f7efdb;
+  --p4:#7a4c9e; --p4s:#f1eaf6;
+  --p5:#ab4436; --p5s:#f8ebe8;
+  --p6:#0e8384; --p6s:#e5f2f2;
+  --p7:#465a78; --p7s:#eaeef4;
+  --b-tafsir:#0c7a5b; --b-hadith:#8a5a00; --b-fiqh:#1f5f9e; --b-aqida:#7d2f8f;
+  --b-quran:#2e7d32; --b-tasawwuf:#9c4a1a; --b-usul:#546e7a; --b-tarikh:#6d4c41; --b-islah:#ad1457;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Tajawal',system-ui,sans-serif;font-size:16px;line-height:1.7;
+  background-image:radial-gradient(circle at 1px 1px, rgba(120,100,60,.06) 1px, transparent 0);background-size:26px 26px}
+h1,h2,h3,.amiri{font-family:'Amiri','Tajawal',serif}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* ===== Header ===== */
+header.hero{background:linear-gradient(160deg,#1d2a24 0%,#20343d 55%,#2b2436 100%);color:#f2ecdc;padding:44px 0 30px;position:relative;overflow:hidden}
+header.hero::before{content:"";position:absolute;inset:0;opacity:.09;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%23f2ecdc' stroke-width='1'%3E%3Cpath d='M42 6l10 26 26 10-26 10-10 26-10-26-26-10 26-10z'/%3E%3Ccircle cx='42' cy='42' r='12'/%3E%3C/g%3E%3C/svg%3E")}
+header.hero .wrap{position:relative}
+.kicker{letter-spacing:.14em;font-weight:500;font-size:.82rem;color:#cdbf9a;margin-bottom:8px}
+h1{font-size:clamp(1.7rem,4vw,2.9rem);margin:0 0 6px;font-weight:700;line-height:1.35}
+.sub{color:#d8d2c0;max-width:820px;font-weight:300;font-size:1.02rem;margin:0}
+
+/* ===== Frise signature ===== */
+.timeline{margin-top:26px}
+.timeline .bar{display:flex;width:100%;border-radius:10px;overflow:hidden;border:1px solid rgba(242,236,220,.25)}
+.timeline a.seg{display:block;color:#fff;text-decoration:none;padding:10px 6px;text-align:center;font-size:.78rem;font-weight:700;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:filter .15s,transform .15s;position:relative}
+.timeline a.seg:hover,.timeline a.seg:focus-visible{filter:brightness(1.18);z-index:1}
+.timeline a.seg small{display:block;font-weight:400;font-size:.68rem;opacity:.85}
+.timeline .cap{display:flex;justify-content:space-between;font-size:.72rem;color:#bdb49a;margin-top:5px}
+.s1{background:var(--p1)}.s2{background:var(--p2)}.s3{background:var(--p3)}.s4{background:var(--p4)}
+.s5{background:var(--p5)}.s6{background:var(--p6)}.s7{background:var(--p7)}
+@media(max-width:760px){.timeline a.seg .nm{display:none}.timeline a.seg{padding:8px 2px}}
+
+/* ===== Toolbar ===== */
+.toolbar{position:sticky;top:0;z-index:50;background:rgba(246,241,228,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:10px 0}
+.toolbar .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.search{flex:1 1 260px;display:flex;align-items:center;gap:8px;background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:7px 16px}
+.search svg{flex:none;opacity:.5}
+.search input{border:none;outline:none;background:transparent;width:100%;font-family:inherit;font-size:.95rem;color:var(--ink)}
+.filters{display:flex;flex-wrap:wrap;gap:6px}
+.fbtn{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:4px 13px;font-family:inherit;font-size:.8rem;font-weight:500;color:var(--ink2);cursor:pointer;transition:all .15s}
+.fbtn:hover{border-color:var(--ink2)}
+.fbtn.on{color:#fff;border-color:transparent}
+.fbtn.on[data-d="تفسير"]{background:var(--b-tafsir)} .fbtn.on[data-d="حديث"]{background:var(--b-hadith)}
+.fbtn.on[data-d="فقه"]{background:var(--b-fiqh)} .fbtn.on[data-d="عقيدة"]{background:var(--b-aqida)}
+.fbtn.on[data-d="قراءات"]{background:var(--b-quran)} .fbtn.on[data-d="تصوف"]{background:var(--b-tasawwuf)}
+.fbtn.on[data-d="أصول"]{background:var(--b-usul)} .fbtn.on[data-d="إصلاح"]{background:var(--b-islah)}
+.fbtn.util{border-style:dashed}
+.count{font-size:.78rem;color:var(--ink2);margin-inline-start:auto}
+:focus-visible{outline:3px solid #a8770e;outline-offset:2px;border-radius:4px}
+
+/* ===== Sections période ===== */
+section.period{padding:34px 0 10px;scroll-margin-top:74px}
+.pband{border-radius:16px;color:#fff;padding:22px 26px;display:flex;gap:18px;align-items:center;box-shadow:0 6px 18px rgba(40,30,10,.12)}
+.pband .num{font-family:'Amiri',serif;font-size:2.6rem;font-weight:700;line-height:1;opacity:.85;flex:none;
+  width:64px;height:64px;border:2px solid rgba(255,255,255,.55);border-radius:50%;display:flex;align-items:center;justify-content:center}
+.pband h2{margin:0;font-size:clamp(1.25rem,2.6vw,1.75rem)}
+.pband .dates{font-weight:800;font-size:.95rem;opacity:.92;letter-spacing:.02em}
+.pband p{margin:5px 0 0;font-size:.92rem;font-weight:300;opacity:.94;max-width:900px}
+.pd1 .pband{background:linear-gradient(135deg,var(--p1),#0d4d2c)} .pd2 .pband{background:linear-gradient(135deg,var(--p2),#33607f)}
+.pd3 .pband{background:linear-gradient(135deg,#232323,#4d3a06 60%,var(--p3))} .pd4 .pband{background:linear-gradient(135deg,var(--p4),#583672)}
+.pd5 .pband{background:linear-gradient(135deg,var(--p5),#7e2f24)} .pd6 .pband{background:linear-gradient(135deg,var(--p6),#0a5f60)}
+.pd7 .pband{background:linear-gradient(135deg,var(--p7),#2f3e56)}
+.pd1{--pc:var(--p1);--ps:var(--p1s)} .pd2{--pc:var(--p2);--ps:var(--p2s)} .pd3{--pc:var(--p3);--ps:var(--p3s)}
+.pd4{--pc:var(--p4);--ps:var(--p4s)} .pd5{--pc:var(--p5);--ps:var(--p5s)} .pd6{--pc:var(--p6);--ps:var(--p6s)} .pd7{--pc:var(--p7);--ps:var(--p7s)}
+.subh{display:flex;align-items:center;gap:10px;margin:28px 0 14px;color:var(--pc);font-size:1.15rem;font-weight:800}
+.subh::after{content:"";flex:1;height:1.5px;background:linear-gradient(to left,var(--pc),transparent)}
+.subh .ic{flex:none;width:30px;height:30px;border-radius:8px;background:var(--pc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.95rem}
+
+/* ===== Cartes dynasties ===== */
+.dyngrid{display:grid;gap:12px}
+details.dyn{background:var(--card);border:1px solid var(--line);border-inline-start:5px solid var(--pc);border-radius:12px;overflow:hidden}
+details.dyn summary{list-style:none;cursor:pointer;padding:13px 16px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;transition:background .15s}
+details.dyn summary::-webkit-details-marker{display:none}
+details.dyn summary:hover{background:var(--ps)}
+details.dyn[open] summary{background:var(--ps);border-bottom:1px dashed var(--line)}
+.dname{font-family:'Amiri',serif;font-weight:700;font-size:1.14rem}
+.ddates{color:var(--pc);font-weight:800;font-size:.86rem}
+.dmeta{color:var(--ink2);font-size:.8rem}
+.dcap{background:var(--ps);color:var(--pc);border-radius:999px;padding:1px 10px;font-size:.74rem;font-weight:700}
+.chev{margin-inline-start:auto;color:var(--pc);transition:transform .2s;font-size:.8rem;align-self:center}
+details[open] .chev{transform:rotate(90deg)}
+.dbody{padding:6px 16px 14px}
+.dnote{font-size:.83rem;color:var(--ink2);margin:8px 0 10px;border-inline-start:3px solid var(--ps);padding-inline-start:10px}
+table.rt{width:100%;border-collapse:collapse;font-size:.88rem}
+table.rt th{text-align:right;color:var(--pc);font-size:.76rem;font-weight:800;padding:5px 8px;border-bottom:1.5px solid var(--ps)}
+table.rt td{padding:5px 8px;border-bottom:1px solid #f0ead9;vertical-align:top}
+table.rt tr:last-child td{border-bottom:none}
+table.rt tr:hover td{background:#faf6ea}
+td.rn{font-weight:700;font-family:'Amiri',serif;font-size:.98rem}
+td.ry,td.rd{white-space:nowrap;color:var(--ink2)}
+td.rd{font-weight:700;color:#8c3b2e}
+.minors{background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:12px 16px;font-size:.87rem;color:var(--ink2)}
+.minors b{color:var(--ink)}
+
+/* ===== Cartes savants ===== */
+.schgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:12px}
+.sch{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 15px 11px;position:relative;transition:transform .15s,box-shadow .15s}
+.sch:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(60,45,15,.1)}
+.sch::before{content:"";position:absolute;top:0;right:0;left:0;height:3.5px;background:var(--pc);border-radius:12px 12px 0 0}
+.sname{font-family:'Amiri',serif;font-weight:700;font-size:1.06rem;line-height:1.5;margin-bottom:2px}
+.sdeath{font-size:.83rem;font-weight:800;color:#8c3b2e;margin-bottom:5px}
+.smeta{font-size:.78rem;color:var(--ink2);margin-top:6px;line-height:1.65}
+.smeta b{color:var(--ink);font-weight:500}
+.badges{display:flex;flex-wrap:wrap;gap:4px;margin-top:2px}
+.bdg{color:#fff;border-radius:6px;padding:1px 8px;font-size:.7rem;font-weight:700}
+.bdg[data-d="تفسير"]{background:var(--b-tafsir)} .bdg[data-d="حديث"]{background:var(--b-hadith)}
+.bdg[data-d="فقه"]{background:var(--b-fiqh)} .bdg[data-d="عقيدة"]{background:var(--b-aqida)}
+.bdg[data-d="قراءات"]{background:var(--b-quran)} .bdg[data-d="تصوف"]{background:var(--b-tasawwuf)}
+.bdg[data-d="أصول"]{background:var(--b-usul)} .bdg[data-d="تاريخ"]{background:var(--b-tarikh)} .bdg[data-d="إصلاح"]{background:var(--b-islah)}
+.tag{display:inline-block;background:var(--ps);color:var(--pc);border-radius:6px;padding:0 7px;font-size:.7rem;font-weight:800;margin-inline-start:6px;vertical-align:middle}
+.unc{color:#a15c00;font-size:.78em;font-weight:600;border-bottom:1px dotted #a15c00;cursor:help}
+.honor{background:linear-gradient(135deg,#fdf9ec,#f3ecd7);border:1.5px solid #d9c98f;border-radius:14px;padding:16px 20px;margin-bottom:12px}
+.honor .sname{font-size:1.3rem}
+.hide{display:none!important}
+
+/* ===== Footer ===== */
+footer{margin-top:50px;background:#241f18;color:#cfc7b2;padding:34px 0 44px;font-size:.88rem}
+footer h3{color:#efe7cf;font-size:1.2rem;margin:0 0 10px}
+footer ul{margin:8px 0;padding-inline-start:20px}
+footer li{margin-bottom:6px}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.dot{width:12px;height:12px;border-radius:3px;display:inline-block}
+@media print{.toolbar{display:none}details.dyn{break-inside:avoid}details.dyn:not([open]) .dbody{display:block}.sch{break-inside:avoid}body{background:#fff}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">مشروع مرجعي تاريخي</div>
+    <h1>الخطّ الزمني للعالم الإسلامي</h1>
+    <p class="sub">الدول والكيانات السياسية، والحكّام وتواريخ وفاتهم، وعلماء الدين المعاصرون لكل عصر — من الهجرة النبوية إلى إلغاء الخلافة العثمانية (١–١٣٤٢ هـ). جميع التواريخ بالتقويم الهجري.</p>
+    <nav class="timeline" aria-label="التنقل بين الفترات">
+      <div class="bar">
+        <a class="seg s1" style="flex:0 0 5%"  href="#p1" title="العهد النبوي والخلافة الراشدة">١<span class="nm"><small>الراشدون</small></span></a>
+        <a class="seg s2" style="flex:0 0 8%"  href="#p2" title="الخلافة الأموية">٢<span class="nm"><small>الأمويون</small></span></a>
+        <a class="seg s3" style="flex:0 0 15%" href="#p3" title="الخلافة العباسية — الوحدة">٣<span class="nm"><small>العباسيون</small></span></a>
+        <a class="seg s4" style="flex:0 0 23%" href="#p4" title="عصر الدول المتفرقة">٤<span class="nm"><small>الدول المتفرقة</small></span></a>
+        <a class="seg s5" style="flex:0 0 19%" href="#p5" title="ما بعد سقوط بغداد">٥<span class="nm"><small>المماليك والنشوء العثماني</small></span></a>
+        <a class="seg s6" style="flex:0 0 21%" href="#p6" title="الإمبراطوريات الكبرى">٦<span class="nm"><small>الإمبراطوريات</small></span></a>
+        <a class="seg s7" style="flex:0 0 9%"  href="#p7" title="العصر الحديث">٧<span class="nm"><small>العصر الحديث</small></span></a>
+      </div>
+      <div class="cap"><span>١ هـ — الهجرة النبوية</span><span>عرض الفترات بطول يناسب مدتها الحقيقية</span><span>١٣٤٢ هـ — إلغاء الخلافة</span></div>
+    </nav>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="wrap row">
+    <label class="search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <input id="q" type="search" placeholder="ابحث عن حاكم أو عالم أو دولة… (مثال: ابن حجر، صلاح الدين، السلاجقة)" aria-label="بحث"></label>
+    <div class="filters" role="group" aria-label="تصفية العلماء حسب التخصص">
+      <button class="fbtn" data-d="تفسير">تفسير</button><button class="fbtn" data-d="حديث">حديث</button>
+      <button class="fbtn" data-d="فقه">فقه</button><button class="fbtn" data-d="عقيدة">عقيدة</button>
+      <button class="fbtn" data-d="قراءات">قراءات</button><button class="fbtn" data-d="تصوف">تصوف</button>
+      <button class="fbtn" data-d="أصول">أصول</button><button class="fbtn" data-d="إصلاح">إصلاح</button>
+      <button class="fbtn util" id="expandAll">فتح الكل ▾</button>
+    </div>
+    <span class="count" id="cnt"></span>
+  </div>
+</div>
+
+<main class="wrap">
+<!-- ================= الفترة ١ ================= -->
+<section class="period pd1" id="p1">
+  <div class="pband">
+    <div class="num">١</div>
+    <div>
+      <h2>العهد النبوي والخلافة الراشدة <span class="dates">(١–٤١ هـ)</span></h2>
+      <p>قيام الدولة الإسلامية الأولى في المدينة المنوّرة، ثم عصر الخلفاء الراشدين: حفظ القرآن وجمعه، الفتوحات الكبرى في الشام والعراق ومصر وفارس، وتأسيس الأمصار والدواوين. ينتهي العصر بعام الجماعة سنة ٤١ هـ.</p>
+    </div>
+  </div>
+
+  <h3 class="subh"><span class="ic">◈</span> الدول والكيانات السياسية</h3>
+  <div class="dyngrid">
+    <details class="dyn" open>
+      <summary><span class="dname">الدولة النبوية ثم الخلافة الراشدة</span><span class="ddates">١–٤١ هـ</span><span class="dcap">العاصمة: المدينة المنورة ثم الكوفة</span><span class="dmeta">الجزيرة العربية ثم الشام والعراق ومصر وفارس</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <div class="honor">
+          <div class="sname">رسول الله محمد بن عبد الله ﷺ</div>
+          <div class="sdeath">قيادة الدولة: ١–١١ هـ · الوفاة: ربيع الأول ١١ هـ بالمدينة المنورة</div>
+          <div class="smeta">خاتم النبيين، مؤسس الدولة الإسلامية بالمدينة بعد الهجرة، وواضع دستورها الأول (الصحيفة). يُذكر هنا تشريفاً لا مقارنةً بالحكّام.</div>
+        </div>
+        <table class="rt">
+          <tr><th>الخليفة</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">أبو بكر الصدّيق عبد الله بن أبي قحافة</td><td class="ry">١١–١٣</td><td class="rd">١٣</td></tr>
+          <tr><td class="rn">عمر بن الخطاب الفاروق</td><td class="ry">١٣–٢٣</td><td class="rd">٢٣</td></tr>
+          <tr><td class="rn">عثمان بن عفّان ذو النورين</td><td class="ry">٢٣–٣٥</td><td class="rd">٣٥</td></tr>
+          <tr><td class="rn">علي بن أبي طالب</td><td class="ry">٣٥–٤٠</td><td class="rd">٤٠</td></tr>
+          <tr><td class="rn">الحسن بن علي (تنازل لمعاوية عام الجماعة)</td><td class="ry">٤٠–٤١</td><td class="rd">٤٩ <span class="unc" title="وقيل ٥٠ هـ">[وقيل ٥٠]</span></td></tr>
+        </table>
+        <p class="dnote">الخلفاء الأربعة الأوائل هم في الوقت نفسه كبار علماء هذا العصر وفقهاؤه؛ صُنّفوا هنا حكّاماً منعاً للتكرار.</p>
+      </div>
+    </details>
+  </div>
+
+  <h3 class="subh"><span class="ic">✎</span> علماء العصر <span class="dmeta">(من الصحابة، مرتَّبون بسنة الوفاة)</span></h3>
+  <div class="schgrid">
+    <div class="sch"><div class="sname">مصعب بن عمير</div><div class="sdeath">استُشهد ٣ هـ (أُحد)</div><div class="badges"><span class="bdg" data-d="قراءات">قرآن وتعليم</span></div><div class="smeta"><b>المدينة</b> · أول سفير ومعلّم للإسلام في المدينة قبل الهجرة</div></div>
+    <div class="sch"><div class="sname">معاذ بن جبل</div><div class="sdeath">ت ١٨ هـ (طاعون عمواس)</div><div class="badges"><span class="bdg" data-d="فقه">فقه</span><span class="bdg" data-d="قراءات">قراءات</span></div><div class="smeta"><b>الشام</b> · «أعلمُ أمتي بالحلال والحرام»، بعثه النبي ﷺ قاضياً ومعلماً إلى اليمن</div></div>
+    <div class="sch"><div class="sname">أبو عبيدة عامر بن الجرّاح</div><div class="sdeath">ت ١٨ هـ (طاعون عمواس)</div><div class="badges"><span class="bdg" data-d="حديث">رواية</span></div><div class="smeta"><b>الشام</b> · أمين هذه الأمة، أحد العشرة المبشرين وقائد فتح الشام</div></div>
+    <div class="sch"><div class="sname">أُبيّ بن كعب</div><div class="sdeath">ت ٣٠ هـ <span class="unc" title="خلاف واسع بين المؤرخين">[روايات: ١٩–٣٢]</span></div><div class="badges"><span class="bdg" data-d="قراءات">قراءات</span><span class="bdg" data-d="تفسير">تفسير</span></div><div class="smeta"><b>المدينة</b> · سيّد القرّاء، من كتبة الوحي وأعلم الصحابة بالقراءة</div></div>
+    <div class="sch"><div class="sname">عبد الله بن مسعود</div><div class="sdeath">ت ٣٢ هـ</div><div class="badges"><span class="bdg" data-d="تفسير">تفسير</span><span class="bdg" data-d="فقه">فقه</span><span class="bdg" data-d="قراءات">قراءات</span></div><div class="smeta"><b>الكوفة</b> · مؤسس المدرسة الفقهية بالكوفة التي خرّجت فقهاء العراق</div></div>
+    <div class="sch"><div class="sname">أبو ذرّ الغفاري جُندب بن جنادة</div><div class="sdeath">ت ٣٢ هـ (الرَّبَذة)</div><div class="badges"><span class="bdg" data-d="حديث">رواية</span><span class="bdg" data-d="تصوف">زهد</span></div><div class="smeta"><b>الحجاز</b> · إمام الزهد والصدع بالحق بين الصحابة</div></div>
+    <div class="sch"><div class="sname">أبو الدرداء عويمر بن زيد</div><div class="sdeath">ت ٣٢ هـ</div><div class="badges"><span class="bdg" data-d="قراءات">قراءات</span><span class="bdg" data-d="فقه">فقه</span></div><div class="smeta"><b>دمشق</b> · حكيم هذه الأمة وقاضي دمشق ومُقرئها الأول</div></div>
+    <div class="sch"><div class="sname">عبد الرحمن بن عوف</div><div class="sdeath">ت ٣٢ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه</span></div><div class="smeta"><b>المدينة</b> · من العشرة المبشرين وأهل الشورى، ومن فقهاء الصحابة المُفتين</div></div>
+    <div class="sch"><div class="sname">سلمان الفارسي</div><div class="sdeath">ت ٣٣ هـ <span class="unc" title="وقيل ٣٦ هـ">[وقيل ٣٦]</span></div><div class="badges"><span class="bdg" data-d="تصوف">زهد</span><span class="bdg" data-d="حديث">رواية</span></div><div class="smeta"><b>المدائن</b> · «سلمان منا أهل البيت»، صاحب مشورة الخندق وأمير المدائن</div></div>
+    <div class="sch"><div class="sname">عبادة بن الصامت</div><div class="sdeath">ت ٣٤ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه</span><span class="bdg" data-d="قراءات">قرآن</span></div><div class="smeta"><b>فلسطين</b> · أول قاضٍ للإسلام في فلسطين، ومعلّم أهل الصُّفَّة القرآن</div></div>
+    <div class="sch"><div class="sname">حذيفة بن اليمان</div><div class="sdeath">ت ٣٦ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>المدائن</b> · صاحب سرّ النبي ﷺ وأعلم الناس بأحاديث الفتن</div></div>
+    <div class="sch"><div class="sname">عمّار بن ياسر</div><div class="sdeath">استُشهد ٣٧ هـ (صفّين)</div><div class="badges"><span class="bdg" data-d="حديث">رواية</span></div><div class="smeta"><b>الكوفة</b> · من السابقين الأولين، أول من بنى مسجداً في الإسلام بيده</div></div>
+  </div>
+</section>
+
+<!-- ================= الفترة ٢ ================= -->
+<section class="period pd2" id="p2">
+  <div class="pband">
+    <div class="num">٢</div>
+    <div>
+      <h2>الخلافة الأموية <span class="dates">(٤١–١٣٢ هـ)</span></h2>
+      <p>أول ملك وراثي في الإسلام وعاصمته دمشق. بلغت الدولة أقصى اتساع عرفه المسلمون: من الأندلس والمغرب غرباً إلى السند وما وراء النهر شرقاً. عصر التعريب وسكّ العملة الإسلامية وبناء قبة الصخرة والجامع الأموي، وفيه عاش كبار التابعين وبدأ تدوين الحديث.</p>
+    </div>
+  </div>
+
+  <h3 class="subh"><span class="ic">◈</span> الدول والكيانات السياسية</h3>
+  <div class="dyngrid">
+    <details class="dyn">
+      <summary><span class="dname">الخلافة الأموية</span><span class="ddates">٤١–١٣٢ هـ</span><span class="dcap">العاصمة: دمشق</span><span class="dmeta">من الأندلس إلى السند · ١٤ خليفة (قائمة كاملة)</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الخليفة</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">معاوية بن أبي سفيان (المؤسس)</td><td class="ry">٤١–٦٠</td><td class="rd">٦٠</td></tr>
+          <tr><td class="rn">يزيد الأول بن معاوية</td><td class="ry">٦٠–٦٤</td><td class="rd">٦٤</td></tr>
+          <tr><td class="rn">معاوية الثاني بن يزيد</td><td class="ry">٦٤</td><td class="rd">٦٤</td></tr>
+          <tr><td class="rn">مروان بن الحكم</td><td class="ry">٦٤–٦٥</td><td class="rd">٦٥</td></tr>
+          <tr><td class="rn">عبد الملك بن مروان (المؤسس الثاني: التعريب والدينار)</td><td class="ry">٦٥–٨٦</td><td class="rd">٨٦</td></tr>
+          <tr><td class="rn">الوليد الأول بن عبد الملك (فتح الأندلس والسند)</td><td class="ry">٨٦–٩٦</td><td class="rd">٩٦</td></tr>
+          <tr><td class="rn">سليمان بن عبد الملك</td><td class="ry">٩٦–٩٩</td><td class="rd">٩٩</td></tr>
+          <tr><td class="rn">عمر بن عبد العزيز (الخليفة الراشد الخامس)</td><td class="ry">٩٩–١٠١</td><td class="rd">١٠١</td></tr>
+          <tr><td class="rn">يزيد الثاني بن عبد الملك</td><td class="ry">١٠١–١٠٥</td><td class="rd">١٠٥</td></tr>
+          <tr><td class="rn">هشام بن عبد الملك</td><td class="ry">١٠٥–١٢٥</td><td class="rd">١٢٥</td></tr>
+          <tr><td class="rn">الوليد الثاني بن يزيد</td><td class="ry">١٢٥–١٢٦</td><td class="rd">١٢٦</td></tr>
+          <tr><td class="rn">يزيد الثالث بن الوليد</td><td class="ry">١٢٦</td><td class="rd">١٢٦</td></tr>
+          <tr><td class="rn">إبراهيم بن الوليد (خُلع)</td><td class="ry">١٢٦–١٢٧</td><td class="rd">١٣٢ <span class="unc" title="مختلف في سنة وفاته">[غير مؤكد]</span></td></tr>
+          <tr><td class="rn">مروان الثاني بن محمد (آخر الخلفاء، قُتل ببوصير بمصر)</td><td class="ry">١٢٧–١٣٢</td><td class="rd">١٣٢</td></tr>
+        </table>
+      </div>
+    </details>
+    <details class="dyn">
+      <summary><span class="dname">خلافة عبد الله بن الزبير (بمكة)</span><span class="ddates">٦٤–٧٣ هـ</span><span class="dcap">العاصمة: مكة المكرمة</span><span class="dmeta">الحجاز والعراق واليمن ومعظم الأمصار مؤقتاً</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <p class="dnote">بويع بالخلافة بعد وفاة يزيد وبايعته أكثر الأمصار، حتى قضى عليه الحجّاج بن يوسف بحصار مكة.</p>
+        <table class="rt">
+          <tr><th>الحاكم</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">عبد الله بن الزبير بن العوّام (ابن حواريّ رسول الله ﷺ)</td><td class="ry">٦٤–٧٣</td><td class="rd">٧٣</td></tr>
+        </table>
+      </div>
+    </details>
+  </div>
+
+  <h3 class="subh"><span class="ic">✎</span> علماء العصر <span class="dmeta">(كبار الصحابة المتأخرين وأئمة التابعين)</span></h3>
+  <div class="schgrid">
+    <div class="sch"><div class="sname">أبو موسى الأشعري <span class="tag">صحابي</span></div><div class="sdeath">ت ٤٤ هـ <span class="unc" title="وقيل ٥٠ هـ">[وقيل ٥٠]</span></div><div class="badges"><span class="bdg" data-d="قراءات">قراءات</span><span class="bdg" data-d="فقه">فقه</span></div><div class="smeta"><b>الكوفة/البصرة</b> · فقيه البصرة ومُقرئها، وأحد الحكمين</div></div>
+    <div class="sch"><div class="sname">زيد بن ثابت <span class="tag">صحابي</span></div><div class="sdeath">ت ٤٥ هـ <span class="unc" title="روايات بين ٤٢ و٥٦ هـ">[روايات: ٤٢–٥٦]</span></div><div class="badges"><span class="bdg" data-d="قراءات">قراءات</span><span class="bdg" data-d="فقه">فرائض</span></div><div class="smeta"><b>المدينة</b> · كاتب الوحي ورئيس لجنتي جمع القرآن، أفرضُ الأمة</div></div>
+    <div class="sch"><div class="sname">أم المؤمنين عائشة بنت أبي بكر <span class="tag">صحابية</span></div><div class="sdeath">ت ٥٨ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه</span><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>المدينة</b> · أفقه نساء الأمة، من المكثرين في الرواية ومرجع كبار الصحابة</div></div>
+    <div class="sch"><div class="sname">أبو هريرة عبد الرحمن بن صخر <span class="tag">صحابي</span></div><div class="sdeath">ت ٥٩ هـ <span class="unc" title="وقيل ٥٧ أو ٥٨">[وقيل ٥٧/٥٨]</span></div><div class="badges"><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>المدينة</b> · أكثر الصحابة رواية للحديث على الإطلاق</div></div>
+    <div class="sch"><div class="sname">عبد الله بن عمرو بن العاص <span class="tag">صحابي</span></div><div class="sdeath">ت ٦٥ هـ <span class="unc" title="خلاف في السنة والمكان">[خلاف]</span></div><div class="badges"><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>مصر/الطائف</b> · صاحب «الصحيفة الصادقة»، أول من دوّن الحديث بإذن النبي ﷺ</div></div>
+    <div class="sch"><div class="sname">عبد الله بن عباس <span class="tag">صحابي</span></div><div class="sdeath">ت ٦٨ هـ (الطائف)</div><div class="badges"><span class="bdg" data-d="تفسير">تفسير</span><span class="bdg" data-d="فقه">فقه</span></div><div class="smeta"><b>مكة</b> · حَبْر الأمة وترجمان القرآن، إمام مدرسة التفسير بمكة</div></div>
+    <div class="sch"><div class="sname">عبد الله بن عمر بن الخطاب <span class="tag">صحابي</span></div><div class="sdeath">ت ٧٣ هـ <span class="unc" title="وقيل ٧٤">[وقيل ٧٤]</span></div><div class="badges"><span class="bdg" data-d="فقه">فقه</span><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>مكة</b> · إمام الاتّباع والتحرّي، عمدة فقه المدينة</div></div>
+    <div class="sch"><div class="sname">أبو سعيد الخُدري <span class="tag">صحابي</span></div><div class="sdeath">ت ٧٤ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>المدينة</b> · من المكثرين في الرواية وفقهاء الصحابة الشباب</div></div>
+    <div class="sch"><div class="sname">جابر بن عبد الله الأنصاري <span class="tag">صحابي</span></div><div class="sdeath">ت ٧٨ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="فقه">فقه</span></div><div class="smeta"><b>المدينة</b> · صاحب حلقة العلم بالمسجد النبوي، وراوي حديث الحج الطويل</div></div>
+    <div class="sch"><div class="sname">سعيد بن المسيّب</div><div class="sdeath">ت ٩٤ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه</span><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>المدينة</b> · سيّد التابعين وكبير فقهاء المدينة السبعة</div></div>
+    <div class="sch"><div class="sname">عروة بن الزبير</div><div class="sdeath">ت ٩٤ هـ <span class="unc" title="وقيل ٩٣">[وقيل ٩٣]</span></div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="تاريخ">مغازي</span></div><div class="smeta"><b>المدينة</b> · أحد الفقهاء السبعة ومؤسس علم المغازي والسيرة</div></div>
+    <div class="sch"><div class="sname">علي بن الحسين زين العابدين</div><div class="sdeath">ت ٩٤ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه</span><span class="bdg" data-d="تصوف">زهد</span></div><div class="smeta"><b>المدينة</b> · سيّد أهل البيت في زمانه، صاحب الصحيفة السجّادية</div></div>
+    <div class="sch"><div class="sname">سعيد بن جُبير</div><div class="sdeath">قُتل ٩٥ هـ (قتله الحجّاج)</div><div class="badges"><span class="bdg" data-d="تفسير">تفسير</span><span class="bdg" data-d="فقه">فقه</span></div><div class="smeta"><b>الكوفة</b> · تلميذ ابن عباس؛ «ما على وجه الأرض أحد إلا وهو محتاج إلى علمه»</div></div>
+    <div class="sch"><div class="sname">إبراهيم النَّخَعي</div><div class="sdeath">ت ٩٦ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه</span></div><div class="smeta"><b>الكوفة</b> · فقيه العراق وحلقة الوصل إلى فقه أبي حنيفة عبر حمّاد</div></div>
+    <div class="sch"><div class="sname">الشعبي عامر بن شراحيل</div><div class="sdeath">ت ١٠٣ هـ <span class="unc" title="روايات بين ١٠٣ و١١٠">[روايات: ١٠٣–١١٠]</span></div><div class="badges"><span class="bdg" data-d="فقه">فقه</span><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>الكوفة</b> · قاضٍ وحافظ؛ أدرك خمسمئة من الصحابة</div></div>
+    <div class="sch"><div class="sname">مجاهد بن جَبْر</div><div class="sdeath">ت ١٠٤ هـ <span class="unc" title="وقيل ١٠٢/١٠٣">[وقيل ١٠٢/١٠٣]</span></div><div class="badges"><span class="bdg" data-d="تفسير">تفسير</span></div><div class="smeta"><b>مكة</b> · إمام المفسرين من التابعين؛ عرض القرآن على ابن عباس ثلاثين مرة</div></div>
+    <div class="sch"><div class="sname">عِكرمة مولى ابن عباس</div><div class="sdeath">ت ١٠٥ هـ <span class="unc" title="وقيل ١٠٤/١٠٧">[وقيل ١٠٤/١٠٧]</span></div><div class="badges"><span class="bdg" data-d="تفسير">تفسير</span></div><div class="smeta"><b>مكة</b> · ناشر علم ابن عباس في الآفاق من المغرب إلى خراسان</div></div>
+    <div class="sch"><div class="sname">القاسم بن محمد بن أبي بكر</div><div class="sdeath">ت ١٠٦ هـ <span class="unc" title="وقيل ١٠٧/١٠٨">[وقيل ١٠٧/١٠٨]</span></div><div class="badges"><span class="bdg" data-d="فقه">فقه</span></div><div class="smeta"><b>المدينة</b> · أحد الفقهاء السبعة، وجدّ الإمام جعفر الصادق لأمه</div></div>
+    <div class="sch"><div class="sname">طاووس بن كَيسان</div><div class="sdeath">ت ١٠٦ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه</span><span class="bdg" data-d="تصوف">زهد</span></div><div class="smeta"><b>اليمن</b> · فقيه اليمن وعابدها، من كبار أصحاب ابن عباس</div></div>
+    <div class="sch"><div class="sname">الحسن البصري</div><div class="sdeath">ت ١١٠ هـ</div><div class="badges"><span class="bdg" data-d="تصوف">زهد</span><span class="bdg" data-d="تفسير">تفسير</span><span class="bdg" data-d="فقه">فقه</span></div><div class="smeta"><b>البصرة</b> · إمام أهل البصرة وواعظ الأمة؛ إليه تنتسب سلاسل الزهد والتصوف السنّي</div></div>
+    <div class="sch"><div class="sname">محمد بن سيرين</div><div class="sdeath">ت ١١٠ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="فقه">فقه</span></div><div class="smeta"><b>البصرة</b> · إمام الورع ونقد الرواية: «إن هذا العلم دين فانظروا عمّن تأخذون دينكم»</div></div>
+    <div class="sch"><div class="sname">مكحول الشامي</div><div class="sdeath">ت ١١٢ هـ <span class="unc" title="وقيل ١١٣/١١٨">[وقيل ١١٣/١١٨]</span></div><div class="badges"><span class="bdg" data-d="فقه">فقه</span></div><div class="smeta"><b>دمشق</b> · فقيه أهل الشام في زمانه</div></div>
+    <div class="sch"><div class="sname">محمد الباقر بن علي بن الحسين</div><div class="sdeath">ت ١١٤ هـ <span class="unc" title="وقيل ١١٧">[وقيل ١١٧]</span></div><div class="badges"><span class="bdg" data-d="فقه">فقه</span><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>المدينة</b> · «باقر العلم»، من أعلام أهل البيت وعلماء المدينة</div></div>
+    <div class="sch"><div class="sname">عطاء بن أبي رَباح</div><div class="sdeath">ت ١١٤ هـ <span class="unc" title="وقيل ١١٥">[وقيل ١١٥]</span></div><div class="badges"><span class="bdg" data-d="فقه">فقه</span></div><div class="smeta"><b>مكة</b> · مفتي الحرم؛ كان يُنادى في الموسم: لا يُفتي الناسَ إلا عطاء</div></div>
+    <div class="sch"><div class="sname">قتادة بن دِعامة السَّدوسي</div><div class="sdeath">ت ١١٧ هـ <span class="unc" title="وقيل ١١٨">[وقيل ١١٨]</span></div><div class="badges"><span class="bdg" data-d="تفسير">تفسير</span><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>البصرة</b> · حافظ عصره؛ ضرير حفظ من التفسير واللغة ما لم يحفظه غيره</div></div>
+    <div class="sch"><div class="sname">نافع مولى ابن عمر</div><div class="sdeath">ت ١١٧ هـ <span class="unc" title="وقيل ١١٩/١٢٠">[وقيل ١١٩/١٢٠]</span></div><div class="badges"><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>المدينة</b> · رأس «السلسلة الذهبية»: مالك عن نافع عن ابن عمر</div></div>
+    <div class="sch"><div class="sname">محمد بن مسلم بن شهاب الزُّهري</div><div class="sdeath">ت ١٢٤ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="تاريخ">سيرة</span></div><div class="smeta"><b>المدينة/الشام</b> · أول من دوّن الحديث رسمياً بأمر عمر بن عبد العزيز؛ عليه مدار أسانيد الحجاز</div></div>
+  </div>
+</section>
+
+<!-- ================= الفترة ٣ ================= -->
+<section class="period pd3" id="p3">
+  <div class="pband">
+    <div class="num">٣</div>
+    <div>
+      <h2>الخلافة العباسية — الوحدة والازدهار <span class="dates">(١٣٢–٣٣٤ هـ)</span></h2>
+      <p>قيام الدولة العباسية وبناء بغداد (١٤٥ هـ)، والعصر الذهبي للحضارة الإسلامية: تدوين المذاهب الفقهية الأربعة، وتصنيف كتب الحديث الستة، وحركة الترجمة وبيت الحكمة. مع الوقت استقلّت الأطراف بدول تابعة اسمياً للخليفة، حتى دخل البويهيون بغداد سنة ٣٣٤ هـ.</p>
+    </div>
+  </div>
+
+  <h3 class="subh"><span class="ic">◈</span> الدول والكيانات السياسية</h3>
+  <div class="dyngrid">
+    <details class="dyn">
+      <summary><span class="dname">الخلافة العباسية (عصر القوة)</span><span class="ddates">١٣٢–٣٣٤ هـ</span><span class="dcap">العاصمة: بغداد (وسامرّاء ٢٢١–٢٧٩)</span><span class="dmeta">قلب العالم الإسلامي · ٢٢ خليفة (قائمة كاملة)</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <p class="dnote">قامت على أنقاض الأمويين بقيادة أبي مسلم الخراساني. تستمر الخلافة بعد ٣٣٤ هـ تحت وصاية البويهيين ثم السلاجقة (انظر الفترة ٤).</p>
+        <table class="rt">
+          <tr><th>الخليفة</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">أبو العباس السفّاح</td><td class="ry">١٣٢–١٣٦</td><td class="rd">١٣٦</td></tr>
+          <tr><td class="rn">أبو جعفر المنصور (باني بغداد)</td><td class="ry">١٣٦–١٥٨</td><td class="rd">١٥٨</td></tr>
+          <tr><td class="rn">المهدي محمد بن المنصور</td><td class="ry">١٥٨–١٦٩</td><td class="rd">١٦٩</td></tr>
+          <tr><td class="rn">الهادي موسى بن المهدي</td><td class="ry">١٦٩–١٧٠</td><td class="rd">١٧٠</td></tr>
+          <tr><td class="rn">هارون الرشيد (ذروة العصر الذهبي)</td><td class="ry">١٧٠–١٩٣</td><td class="rd">١٩٣</td></tr>
+          <tr><td class="rn">الأمين محمد بن الرشيد</td><td class="ry">١٩٣–١٩٨</td><td class="rd">١٩٨</td></tr>
+          <tr><td class="rn">المأمون عبد الله بن الرشيد (بيت الحكمة، محنة خلق القرآن)</td><td class="ry">١٩٨–٢١٨</td><td class="rd">٢١٨</td></tr>
+          <tr><td class="rn">المعتصم بالله (باني سامرّاء، فاتح عمّورية)</td><td class="ry">٢١٨–٢٢٧</td><td class="rd">٢٢٧</td></tr>
+          <tr><td class="rn">الواثق بالله</td><td class="ry">٢٢٧–٢٣٢</td><td class="rd">٢٣٢</td></tr>
+          <tr><td class="rn">المتوكل على الله (أنهى المحنة ونصر السنة)</td><td class="ry">٢٣٢–٢٤٧</td><td class="rd">٢٤٧</td></tr>
+          <tr><td class="rn">المنتصر بالله</td><td class="ry">٢٤٧–٢٤٨</td><td class="rd">٢٤٨</td></tr>
+          <tr><td class="rn">المستعين بالله</td><td class="ry">٢٤٨–٢٥٢</td><td class="rd">٢٥٢</td></tr>
+          <tr><td class="rn">المعتز بالله</td><td class="ry">٢٥٢–٢٥٥</td><td class="rd">٢٥٥</td></tr>
+          <tr><td class="rn">المهتدي بالله</td><td class="ry">٢٥٥–٢٥٦</td><td class="rd">٢٥٦</td></tr>
+          <tr><td class="rn">المعتمد على الله</td><td class="ry">٢٥٦–٢٧٩</td><td class="rd">٢٧٩</td></tr>
+          <tr><td class="rn">المعتضد بالله (مجدد قوة الدولة)</td><td class="ry">٢٧٩–٢٨٩</td><td class="rd">٢٨٩</td></tr>
+          <tr><td class="rn">المكتفي بالله</td><td class="ry">٢٨٩–٢٩٥</td><td class="rd">٢٩٥</td></tr>
+          <tr><td class="rn">المقتدر بالله</td><td class="ry">٢٩٥–٣٢٠</td><td class="rd">٣٢٠</td></tr>
+          <tr><td class="rn">القاهر بالله (خُلع وسُمل)</td><td class="ry">٣٢٠–٣٢٢</td><td class="rd">٣٣٩</td></tr>
+          <tr><td class="rn">الراضي بالله (آخر خليفة له سلطة فعلية)</td><td class="ry">٣٢٢–٣٢٩</td><td class="rd">٣٢٩</td></tr>
+          <tr><td class="rn">المتقي لله (خُلع وسُمل)</td><td class="ry">٣٢٩–٣٣٣</td><td class="rd">٣٥٧</td></tr>
+          <tr><td class="rn">المستكفي بالله (خلعه البويهيون)</td><td class="ry">٣٣٣–٣٣٤</td><td class="rd">٣٣٨</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">الدولة الأموية في الأندلس</span><span class="ddates">١٣٨–٤٢٢ هـ</span><span class="dcap">العاصمة: قرطبة</span><span class="dmeta">إمارة ثم خلافة (٣١٦ هـ) · أبرز ١٠ حكام</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <p class="dnote">أسسها عبد الرحمن الداخل الناجي من مذبحة الأمويين. أعلن عبد الرحمن الثالث الخلافة سنة ٣١٦ هـ رداً على الفاطميين، وانتهت بفتنة قرطبة وإلغاء الخلافة سنة ٤٢٢ هـ (تمتد إلى الفترة ٤).</p>
+        <table class="rt">
+          <tr><th>الحاكم</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">عبد الرحمن الداخل «صقر قريش»</td><td class="ry">١٣٨–١٧٢</td><td class="rd">١٧٢</td></tr>
+          <tr><td class="rn">هشام الأول</td><td class="ry">١٧٢–١٨٠</td><td class="rd">١٨٠</td></tr>
+          <tr><td class="rn">الحكم الأول</td><td class="ry">١٨٠–٢٠٦</td><td class="rd">٢٠٦</td></tr>
+          <tr><td class="rn">عبد الرحمن الأوسط</td><td class="ry">٢٠٦–٢٣٨</td><td class="rd">٢٣٨</td></tr>
+          <tr><td class="rn">محمد الأول</td><td class="ry">٢٣٨–٢٧٣</td><td class="rd">٢٧٣</td></tr>
+          <tr><td class="rn">عبد الله بن محمد</td><td class="ry">٢٧٥–٣٠٠</td><td class="rd">٣٠٠</td></tr>
+          <tr><td class="rn">عبد الرحمن الناصر (أول خلفاء قرطبة، باني الزهراء)</td><td class="ry">٣٠٠–٣٥٠</td><td class="rd">٣٥٠</td></tr>
+          <tr><td class="rn">الحكم المستنصر (صاحب مكتبة قرطبة العظمى)</td><td class="ry">٣٥٠–٣٦٦</td><td class="rd">٣٦٦</td></tr>
+          <tr><td class="rn">هشام المؤيد (اسمياً؛ الحكم الفعلي للحاجب المنصور بن أبي عامر ت ٣٩٢)</td><td class="ry">٣٦٦–٣٩٩</td><td class="rd">٤٠٣ <span class="unc" title="اضطراب أخباره في الفتنة">[غير مؤكد]</span></td></tr>
+          <tr><td class="rn">فتنة قرطبة وتعاقب أدعياء الخلافة حتى إلغائها</td><td class="ry">٣٩٩–٤٢٢</td><td class="rd">—</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">الأدارسة</span><span class="ddates">١٧٢–٣١١ هـ</span><span class="dcap">العاصمة: وليلي ثم فاس</span><span class="dmeta">المغرب الأقصى · أول دولة إسلامية مستقلة بالمغرب</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الحاكم</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">إدريس الأول بن عبد الله (من ذرية الحسن بن علي)</td><td class="ry">١٧٢–١٧٧</td><td class="rd">١٧٧</td></tr>
+          <tr><td class="rn">إدريس الثاني (باني فاس)</td><td class="ry">١٨٨–٢١٣</td><td class="rd">٢١٣</td></tr>
+          <tr><td class="rn">محمد بن إدريس (قسّم الملك بين إخوته)</td><td class="ry">٢١٣–٢٢١</td><td class="rd">٢٢١</td></tr>
+          <tr><td class="rn">يحيى الرابع (آخر الأقوياء، غلبه الفاطميون)</td><td class="ry">٢٩٢–٣٠٧</td><td class="rd">٣٣١ <span class="unc" title="مختلف فيها">[غير مؤكد]</span></td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">الأغالبة</span><span class="ddates">١٨٤–٢٩٦ هـ</span><span class="dcap">العاصمة: القيروان</span><span class="dmeta">إفريقية وصقلية · فاتحو صقلية (٢١٢ هـ)</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الحاكم</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">إبراهيم بن الأغلب (المؤسس، بتولية من الرشيد)</td><td class="ry">١٨٤–١٩٦</td><td class="rd">١٩٦</td></tr>
+          <tr><td class="rn">زيادة الله الأول (بدأ فتح صقلية بجيش أسد بن الفرات)</td><td class="ry">٢٠١–٢٢٣</td><td class="rd">٢٢٣</td></tr>
+          <tr><td class="rn">إبراهيم الثاني</td><td class="ry">٢٦١–٢٨٩</td><td class="rd">٢٨٩</td></tr>
+          <tr><td class="rn">زيادة الله الثالث (آخرهم، فرّ أمام الفاطميين)</td><td class="ry">٢٩٠–٢٩٦</td><td class="rd">٣٠٤ <span class="unc" title="مختلف فيها">[غير مؤكد]</span></td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">الطاهريون · الصفّاريون · السامانيون</span><span class="ddates">٢٠٥–٣٨٩ هـ</span><span class="dcap">خراسان وما وراء النهر</span><span class="dmeta">دول المشرق المتعاقبة</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الحاكم</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">طاهر بن الحسين «ذو اليمينين» (الطاهريون، نيسابور)</td><td class="ry">٢٠٥–٢٠٧</td><td class="rd">٢٠٧</td></tr>
+          <tr><td class="rn">عبد الله بن طاهر (أشهر الطاهريين)</td><td class="ry">٢١٣–٢٣٠</td><td class="rd">٢٣٠</td></tr>
+          <tr><td class="rn">يعقوب بن الليث الصفّار (الصفّاريون، سجستان)</td><td class="ry">٢٤٧–٢٦٥</td><td class="rd">٢٦٥</td></tr>
+          <tr><td class="rn">عمرو بن الليث الصفّار</td><td class="ry">٢٦٥–٢٨٧</td><td class="rd">٢٨٩</td></tr>
+          <tr><td class="rn">إسماعيل بن أحمد الساماني (مؤسس مجد السامانيين، بخارى)</td><td class="ry">٢٧٩–٢٩٥</td><td class="rd">٢٩٥</td></tr>
+          <tr><td class="rn">نصر الثاني الساماني (بلاطه احتضن العلماء والأدباء)</td><td class="ry">٣٠١–٣٣١</td><td class="rd">٣٣١</td></tr>
+        </table>
+        <p class="dnote">استمر السامانيون حتى ٣٨٩ هـ حين اقتسم الغزنويون والقراخانيون ملكهم.</p>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">الطولونيون ثم الإخشيديون</span><span class="ddates">٢٥٤–٣٥٨ هـ</span><span class="dcap">العاصمة: القطائع ثم الفسطاط</span><span class="dmeta">مصر والشام · أولى دول مصر المستقلة</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الحاكم</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">أحمد بن طولون (باني الجامع الشهير)</td><td class="ry">٢٥٤–٢٧٠</td><td class="rd">٢٧٠</td></tr>
+          <tr><td class="rn">خُمارَوَيه بن أحمد</td><td class="ry">٢٧٠–٢٨٢</td><td class="rd">٢٨٢</td></tr>
+          <tr><td class="rn">محمد بن طُغج الإخشيد (مؤسس الإخشيديين)</td><td class="ry">٣٢٣–٣٣٤</td><td class="rd">٣٣٤</td></tr>
+          <tr><td class="rn">كافور الإخشيدي (الوصي ثم الحاكم، ممدوح المتنبي وهاجيه)</td><td class="ry">٣٥٥–٣٥٧</td><td class="rd">٣٥٧</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">الحمدانيون</span><span class="ddates">٢٩٣–٣٩٤ هـ</span><span class="dcap">الموصل وحلب</span><span class="dmeta">الجزيرة والشام · حماة الثغور ضد الروم</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الحاكم</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">ناصر الدولة الحسن (الموصل)</td><td class="ry">٣١٧–٣٥٦</td><td class="rd">٣٥٨ <span class="unc" title="وقيل ٣٥٧">[وقيل ٣٥٧]</span></td></tr>
+          <tr><td class="rn">سيف الدولة علي (حلب؛ مجالسه جمعت المتنبي والفارابي)</td><td class="ry">٣٣٣–٣٥٦</td><td class="rd">٣٥٦</td></tr>
+          <tr><td class="rn">سعد الدولة شريف بن سيف الدولة</td><td class="ry">٣٥٦–٣٨١</td><td class="rd">٣٨١</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <div class="minors"><b>كيانات أخرى في هذه الفترة:</b> الدولة الرستمية الإباضية بتاهرت (١٦٠–٢٩٦ هـ، مؤسسها عبد الرحمن بن رستم ت ١٧١ هـ <span class="unc" title="مختلف فيها">[غير مؤكد]</span>) · الدولة الزيدية باليمن (منذ ٢٨٤ هـ، مؤسسها الإمام الهادي يحيى بن الحسين ت ٢٩٨ هـ) · بنو مِدرار بسجلماسة · قيام الدولة الفاطمية بإفريقية سنة ٢٩٧ هـ (تفصيلها في الفترة ٤) · حركة القرامطة بالبحرين (استباحوا مكة ونزعوا الحجر الأسود ٣١٧ هـ).</div>
+  </div>
+
+  <h3 class="subh"><span class="ic">✎</span> علماء العصر <span class="dmeta">(عصر تدوين المذاهب والسنّة)</span></h3>
+  <div class="schgrid">
+    <div class="sch"><div class="sname">الإمام أبو حنيفة النعمان بن ثابت</div><div class="sdeath">ت ١٥٠ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه حنفي</span><span class="bdg" data-d="عقيدة">عقيدة</span></div><div class="smeta"><b>الكوفة/بغداد</b> · إمام أهل الرأي وصاحب المذهب الحنفي · <b>الفقه الأكبر</b></div></div>
+    <div class="sch"><div class="sname">الإمام الأوزاعي عبد الرحمن بن عمرو</div><div class="sdeath">ت ١٥٧ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه</span></div><div class="smeta"><b>بيروت</b> · إمام أهل الشام؛ ظل مذهبه معمولاً به بالشام والأندلس قروناً</div></div>
+    <div class="sch"><div class="sname">سفيان الثوري</div><div class="sdeath">ت ١٦١ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="فقه">فقه</span><span class="bdg" data-d="تصوف">زهد</span></div><div class="smeta"><b>الكوفة/البصرة</b> · أمير المؤمنين في الحديث، وصاحب مذهب فقهي اندثر</div></div>
+    <div class="sch"><div class="sname">الليث بن سعد</div><div class="sdeath">ت ١٧٥ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه</span><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>مصر</b> · إمام أهل مصر؛ قال الشافعي: «الليث أفقه من مالك إلا أن أصحابه لم يقوموا به»</div></div>
+    <div class="sch"><div class="sname">الإمام مالك بن أنس</div><div class="sdeath">ت ١٧٩ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه مالكي</span><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>المدينة</b> · إمام دار الهجرة وصاحب المذهب المالكي · <b>الموطّأ</b></div></div>
+    <div class="sch"><div class="sname">عبد الله بن المبارك</div><div class="sdeath">ت ١٨١ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="تصوف">زهد</span></div><div class="smeta"><b>مرو</b> · العالم المجاهد التاجر؛ جمع العلم والزهد والجهاد · <b>الزهد والرقائق</b></div></div>
+    <div class="sch"><div class="sname">القاضي أبو يوسف يعقوب بن إبراهيم</div><div class="sdeath">ت ١٨٢ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه حنفي</span><span class="bdg" data-d="أصول">قضاء</span></div><div class="smeta"><b>بغداد</b> · أول من لُقّب قاضي القضاة، وناشر المذهب الحنفي · <b>الخراج</b></div></div>
+    <div class="sch"><div class="sname">الفُضيل بن عِياض</div><div class="sdeath">ت ١٨٧ هـ</div><div class="badges"><span class="bdg" data-d="تصوف">زهد</span><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>مكة</b> · عابد الحرمين؛ واعظ هارون الرشيد بكلماته الشهيرة</div></div>
+    <div class="sch"><div class="sname">محمد بن الحسن الشيباني</div><div class="sdeath">ت ١٨٩ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه حنفي</span></div><div class="smeta"><b>بغداد/الري</b> · مدوّن المذهب الحنفي في «ظاهر الرواية»؛ عنه أخذ الشافعي فقه العراق</div></div>
+    <div class="sch"><div class="sname">سفيان بن عُيينة</div><div class="sdeath">ت ١٩٨ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="تفسير">تفسير</span></div><div class="smeta"><b>مكة</b> · محدّث الحرم وشيخ الشافعي وأحمد</div></div>
+    <div class="sch"><div class="sname">الإمام الشافعي محمد بن إدريس</div><div class="sdeath">ت ٢٠٤ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه شافعي</span><span class="bdg" data-d="أصول">أصول</span></div><div class="smeta"><b>مصر</b> · صاحب المذهب الشافعي وواضع علم أصول الفقه · <b>الرسالة، الأم</b></div></div>
+    <div class="sch"><div class="sname">عبد الرزاق الصنعاني</div><div class="sdeath">ت ٢١١ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>صنعاء</b> · صاحب «المصنَّف»، من أوعية العلم رحل إليه الأئمة</div></div>
+    <div class="sch"><div class="sname">إسحاق بن راهَوَيه</div><div class="sdeath">ت ٢٣٨ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="فقه">فقه</span></div><div class="smeta"><b>نيسابور</b> · قرين أحمد بن حنبل وشيخ البخاري ومسلم</div></div>
+    <div class="sch"><div class="sname">الإمام أحمد بن حنبل</div><div class="sdeath">ت ٢٤١ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه حنبلي</span><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="عقيدة">عقيدة</span></div><div class="smeta"><b>بغداد</b> · إمام أهل السنة وصابر المحنة، صاحب المذهب الحنبلي · <b>المسند</b></div></div>
+    <div class="sch"><div class="sname">الحارث المحاسبي</div><div class="sdeath">ت ٢٤٣ هـ</div><div class="badges"><span class="bdg" data-d="تصوف">تصوف</span><span class="bdg" data-d="عقيدة">كلام</span></div><div class="smeta"><b>بغداد</b> · واضع علم محاسبة النفس وأصول السلوك · <b>الرعاية لحقوق الله</b></div></div>
+    <div class="sch"><div class="sname">الإمام البخاري محمد بن إسماعيل</div><div class="sdeath">ت ٢٥٦ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>بخارى</b> · أمير المؤمنين في الحديث · <b>الجامع الصحيح</b>، أصح كتاب بعد كتاب الله</div></div>
+    <div class="sch"><div class="sname">الإمام مسلم بن الحجّاج</div><div class="sdeath">ت ٢٦١ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>نيسابور</b> · صاحب ثاني الصحيحين · <b>صحيح مسلم</b></div></div>
+    <div class="sch"><div class="sname">ابن ماجه محمد بن يزيد القزويني</div><div class="sdeath">ت ٢٧٣ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="تفسير">تفسير</span></div><div class="smeta"><b>قزوين</b> · صاحب «السنن» سادس الكتب الستة</div></div>
+    <div class="sch"><div class="sname">أبو داود السجستاني</div><div class="sdeath">ت ٢٧٥ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>البصرة</b> · صاحب «السنن»؛ عمدة الفقهاء في أحاديث الأحكام</div></div>
+    <div class="sch"><div class="sname">الترمذي محمد بن عيسى</div><div class="sdeath">ت ٢٧٩ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>ترمذ</b> · صاحب «الجامع» وأول من قسّم الحديث إلى صحيح وحسن وضعيف بمنهجية</div></div>
+    <div class="sch"><div class="sname">الجُنيد بن محمد البغدادي</div><div class="sdeath">ت ٢٩٧ هـ</div><div class="badges"><span class="bdg" data-d="تصوف">تصوف</span></div><div class="smeta"><b>بغداد</b> · سيد الطائفة وإمام التصوف السني المنضبط بالكتاب والسنة</div></div>
+    <div class="sch"><div class="sname">النَّسائي أحمد بن شعيب</div><div class="sdeath">ت ٣٠٣ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>مصر/الرملة</b> · صاحب «السنن» (المجتبى)، أدقّ أصحاب السنن شرطاً</div></div>
+    <div class="sch"><div class="sname">ابن جرير الطبري محمد بن جرير</div><div class="sdeath">ت ٣١٠ هـ</div><div class="badges"><span class="bdg" data-d="تفسير">تفسير</span><span class="bdg" data-d="تاريخ">تاريخ</span><span class="bdg" data-d="فقه">فقه</span></div><div class="smeta"><b>بغداد</b> · إمام المفسرين والمؤرخين · <b>جامع البيان، تاريخ الأمم والملوك</b></div></div>
+    <div class="sch"><div class="sname">أبو جعفر الطحاوي</div><div class="sdeath">ت ٣٢١ هـ</div><div class="badges"><span class="bdg" data-d="عقيدة">عقيدة</span><span class="bdg" data-d="فقه">فقه حنفي</span><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>مصر</b> · صاحب «العقيدة الطحاوية» المتلقّاة بالقبول، و«شرح معاني الآثار»</div></div>
+    <div class="sch"><div class="sname">أبو الحسن الأشعري علي بن إسماعيل</div><div class="sdeath">ت ٣٢٤ هـ</div><div class="badges"><span class="bdg" data-d="عقيدة">عقيدة</span><span class="bdg" data-d="أصول">كلام</span></div><div class="smeta"><b>البصرة/بغداد</b> · ترك الاعتزال وأسس المدرسة الأشعرية في العقيدة · <b>الإبانة، مقالات الإسلاميين</b></div></div>
+    <div class="sch"><div class="sname">أبو منصور الماتُريدي</div><div class="sdeath">ت ٣٣٣ هـ</div><div class="badges"><span class="bdg" data-d="عقيدة">عقيدة</span><span class="bdg" data-d="تفسير">تفسير</span></div><div class="smeta"><b>سمرقند</b> · إمام المدرسة الماتريدية، ثانية مدرستي أهل السنة في الكلام · <b>التوحيد، تأويلات أهل السنة</b></div></div>
+  </div>
+</section>
+
+<!-- ================= الفترة ٤ ================= -->
+<section class="period pd4" id="p4">
+  <div class="pband">
+    <div class="num">٤</div>
+    <div>
+      <h2>عصر الدول المتفرقة <span class="dates">(٣٣٤–٦٥٦ هـ)</span></h2>
+      <p>الخلافة العباسية تحت وصاية البويهيين ثم السلاجقة، وخلافتان منافستان بالقاهرة وقرطبة. عصر الحروب الصليبية واسترداد القدس، وذروة نضج العلوم الشرعية: المدارس النظامية، وموسوعات الحديث والفقه والأصول. ينتهي بكارثة سقوط بغداد بيد المغول سنة ٦٥٦ هـ.</p>
+    </div>
+  </div>
+
+  <h3 class="subh"><span class="ic">◈</span> الدول والكيانات السياسية</h3>
+  <div class="dyngrid">
+    <details class="dyn">
+      <summary><span class="dname">الخلافة العباسية (تحت الوصاية ثم الإحياء)</span><span class="ddates">٣٣٤–٦٥٦ هـ</span><span class="dcap">العاصمة: بغداد</span><span class="dmeta">١٥ خليفة (قائمة كاملة) · نهايتها بيد هولاكو</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الخليفة</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">المطيع لله (تحت وصاية البويهيين)</td><td class="ry">٣٣٤–٣٦٣</td><td class="rd">٣٦٤</td></tr>
+          <tr><td class="rn">الطائع لله</td><td class="ry">٣٦٣–٣٨١</td><td class="rd">٣٩٣</td></tr>
+          <tr><td class="rn">القادر بالله (صاحب «الاعتقاد القادري»)</td><td class="ry">٣٨١–٤٢٢</td><td class="rd">٤٢٢</td></tr>
+          <tr><td class="rn">القائم بأمر الله (دخل السلاجقة بغداد في عهده ٤٤٧)</td><td class="ry">٤٢٢–٤٦٧</td><td class="rd">٤٦٧</td></tr>
+          <tr><td class="rn">المقتدي بأمر الله</td><td class="ry">٤٦٧–٤٨٧</td><td class="rd">٤٨٧</td></tr>
+          <tr><td class="rn">المستظهر بالله</td><td class="ry">٤٨٧–٥١٢</td><td class="rd">٥١٢</td></tr>
+          <tr><td class="rn">المسترشد بالله (قتله الباطنية)</td><td class="ry">٥١٢–٥٢٩</td><td class="rd">٥٢٩</td></tr>
+          <tr><td class="rn">الراشد بالله (خُلع ثم قُتل)</td><td class="ry">٥٢٩–٥٣٠</td><td class="rd">٥٣٢</td></tr>
+          <tr><td class="rn">المقتفي لأمر الله (استعاد استقلال بغداد الفعلي)</td><td class="ry">٥٣٠–٥٥٥</td><td class="rd">٥٥٥</td></tr>
+          <tr><td class="rn">المستنجد بالله</td><td class="ry">٥٥٥–٥٦٦</td><td class="rd">٥٦٦</td></tr>
+          <tr><td class="rn">المستضيء بأمر الله (خُطب له بمصر بعد زوال الفاطميين)</td><td class="ry">٥٦٦–٥٧٥</td><td class="rd">٥٧٥</td></tr>
+          <tr><td class="rn">الناصر لدين الله (أطول الخلفاء حكماً، مجدد هيبة الخلافة)</td><td class="ry">٥٧٥–٦٢٢</td><td class="rd">٦٢٢</td></tr>
+          <tr><td class="rn">الظاهر بأمر الله</td><td class="ry">٦٢٢–٦٢٣</td><td class="rd">٦٢٣</td></tr>
+          <tr><td class="rn">المستنصر بالله (باني المدرسة المستنصرية)</td><td class="ry">٦٢٣–٦٤٠</td><td class="rd">٦٤٠</td></tr>
+          <tr><td class="rn">المستعصم بالله (آخر خلفاء بغداد، قتله هولاكو)</td><td class="ry">٦٤٠–٦٥٦</td><td class="rd">٦٥٦</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">الدولة الفاطمية (العبيدية)</span><span class="ddates">٢٩٧–٥٦٧ هـ</span><span class="dcap">المهدية ثم القاهرة (٣٥٨)</span><span class="dmeta">إفريقية ثم مصر والشام والحجاز · ١٤ خليفة إسماعيلي (كاملة)</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <p class="dnote">خلافة إسماعيلية شيعية نازعت العباسيين لقب الخلافة. بنت القاهرة والأزهر، وأنهاها صلاح الدين سنة ٥٦٧ هـ.</p>
+        <table class="rt">
+          <tr><th>الخليفة</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">عبيد الله المهدي (المؤسس بإفريقية)</td><td class="ry">٢٩٧–٣٢٢</td><td class="rd">٣٢٢</td></tr>
+          <tr><td class="rn">القائم بأمر الله</td><td class="ry">٣٢٢–٣٣٤</td><td class="rd">٣٣٤</td></tr>
+          <tr><td class="rn">المنصور بالله</td><td class="ry">٣٣٤–٣٤١</td><td class="rd">٣٤١</td></tr>
+          <tr><td class="rn">المعز لدين الله (فاتح مصر وباني القاهرة)</td><td class="ry">٣٤١–٣٦٥</td><td class="rd">٣٦٥</td></tr>
+          <tr><td class="rn">العزيز بالله</td><td class="ry">٣٦٥–٣٨٦</td><td class="rd">٣٨٦</td></tr>
+          <tr><td class="rn">الحاكم بأمر الله (اختفى غامضاً؛ ألّهته الدروز)</td><td class="ry">٣٨٦–٤١١</td><td class="rd">٤١١</td></tr>
+          <tr><td class="rn">الظاهر لإعزاز دين الله</td><td class="ry">٤١١–٤٢٧</td><td class="rd">٤٢٧</td></tr>
+          <tr><td class="rn">المستنصر بالله (أطولهم حكماً؛ الشدة المستنصرية)</td><td class="ry">٤٢٧–٤٨٧</td><td class="rd">٤٨٧</td></tr>
+          <tr><td class="rn">المستعلي بالله</td><td class="ry">٤٨٧–٤٩٥</td><td class="rd">٤٩٥</td></tr>
+          <tr><td class="rn">الآمر بأحكام الله (اغتالته النزارية)</td><td class="ry">٤٩٥–٥٢٤</td><td class="rd">٥٢٤</td></tr>
+          <tr><td class="rn">الحافظ لدين الله</td><td class="ry">٥٢٤–٥٤٤</td><td class="rd">٥٤٤</td></tr>
+          <tr><td class="rn">الظافر بأمر الله (اغتيل)</td><td class="ry">٥٤٤–٥٤٩</td><td class="rd">٥٤٩</td></tr>
+          <tr><td class="rn">الفائز بنصر الله (مات صبياً)</td><td class="ry">٥٤٩–٥٥٥</td><td class="rd">٥٥٥</td></tr>
+          <tr><td class="rn">العاضد لدين الله (آخرهم؛ ألغى صلاح الدين خلافته)</td><td class="ry">٥٥٥–٥٦٧</td><td class="rd">٥٦٧</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">البويهيون</span><span class="ddates">٣٣٤–٤٤٧ هـ</span><span class="dcap">شيراز والري وبغداد</span><span class="dmeta">فارس والعراق · أوصياء على الخلافة</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الحاكم</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">عماد الدولة علي (المؤسس، فارس)</td><td class="ry">٣٢٢–٣٣٨</td><td class="rd">٣٣٨</td></tr>
+          <tr><td class="rn">معز الدولة أحمد (دخل بغداد ٣٣٤)</td><td class="ry">٣٣٤–٣٥٦</td><td class="rd">٣٥٦</td></tr>
+          <tr><td class="rn">ركن الدولة الحسن (الري وأصفهان)</td><td class="ry">٣٣٥–٣٦٦</td><td class="rd">٣٦٦</td></tr>
+          <tr><td class="rn">عضد الدولة فنّاخسرو (أعظمهم؛ أول من لُقّب شاهنشاه في الإسلام)</td><td class="ry">٣٦٧–٣٧٢</td><td class="rd">٣٧٢</td></tr>
+          <tr><td class="rn">بهاء الدولة</td><td class="ry">٣٧٩–٤٠٣</td><td class="rd">٤٠٣</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">الدولة الغزنوية</span><span class="ddates">٣٥١–٥٨٢ هـ</span><span class="dcap">العاصمة: غزنة ثم لاهور</span><span class="dmeta">خراسان وأفغانستان والهند · فاتحو شمال الهند</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الحاكم</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">سُبُكتِكين (المؤسس)</td><td class="ry">٣٦٦–٣٨٧</td><td class="rd">٣٨٧</td></tr>
+          <tr><td class="rn">محمود الغزنوي «يمين الدولة» (غزا الهند سبع عشرة غزوة)</td><td class="ry">٣٨٨–٤٢١</td><td class="rd">٤٢١</td></tr>
+          <tr><td class="rn">مسعود بن محمود (هُزم أمام السلاجقة في دَنْدانقان ٤٣١)</td><td class="ry">٤٢١–٤٣٢</td><td class="rd">٤٣٢</td></tr>
+          <tr><td class="rn">إبراهيم بن مسعود (أطولهم حكماً بعد الانكماش)</td><td class="ry">٤٥١–٤٩٢</td><td class="rd">٤٩٢</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">السلاجقة العظام</span><span class="ddates">٤٢٩–٥٥٢ هـ</span><span class="dcap">نيسابور ثم الري وأصفهان ومرو</span><span class="dmeta">من كاشغر إلى الشام · حماة الخلافة السنية</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <p class="dnote">أتراك غزّ سنّة أنهوا نفوذ البويهيين وكسروا الروم في ملاذكرد (٤٦٣ هـ) ففتحوا الأناضول. وزيرهم نظام الملك (اغتيل ٤٨٥) مؤسس المدارس النظامية.</p>
+        <table class="rt">
+          <tr><th>السلطان</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">طغرل بك (المؤسس، دخل بغداد ٤٤٧)</td><td class="ry">٤٢٩–٤٥٥</td><td class="rd">٤٥٥</td></tr>
+          <tr><td class="rn">ألب أرسلان (بطل ملاذكرد)</td><td class="ry">٤٥٥–٤٦٥</td><td class="rd">٤٦٥</td></tr>
+          <tr><td class="rn">ملكشاه (ذروة الدولة)</td><td class="ry">٤٦٥–٤٨٥</td><td class="rd">٤٨٥</td></tr>
+          <tr><td class="rn">بركياروق بن ملكشاه</td><td class="ry">٤٨٧–٤٩٨</td><td class="rd">٤٩٨</td></tr>
+          <tr><td class="rn">محمد تَپَر بن ملكشاه</td><td class="ry">٤٩٨–٥١١</td><td class="rd">٥١١</td></tr>
+          <tr><td class="rn">سنجر بن ملكشاه (آخر العظام، خراسان)</td><td class="ry">٥١١–٥٥٢</td><td class="rd">٥٥٢</td></tr>
+        </table>
+        <p class="dnote"><b>سلاجقة الروم</b> بالأناضول (٤٧٠–٧٠٧ هـ، قونية): أبرزهم قِلِج أرسلان الثاني (ت ٥٨٨)، وعلاء الدين كيقباد الأول (ت ٦٣٤) الذي شهدت الدولة في عهده ذروتها قبل خضوعها للمغول.</p>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">دولة المرابطين</span><span class="ddates">٤٤٨–٥٤١ هـ</span><span class="dcap">العاصمة: مراكش</span><span class="dmeta">المغرب والأندلس · منقذو الأندلس في الزلّاقة</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الحاكم (أمير المسلمين)</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">عبد الله بن ياسين (الإمام المؤسس للحركة)</td><td class="ry">٤٣٠–٤٥١</td><td class="rd">٤٥١</td></tr>
+          <tr><td class="rn">يوسف بن تاشفين (باني مراكش وبطل الزلّاقة ٤٧٩)</td><td class="ry">٤٥٣–٥٠٠</td><td class="rd">٥٠٠</td></tr>
+          <tr><td class="rn">علي بن يوسف</td><td class="ry">٥٠٠–٥٣٧</td><td class="rd">٥٣٧</td></tr>
+          <tr><td class="rn">تاشفين بن علي (قُتل في حرب الموحدين)</td><td class="ry">٥٣٧–٥٣٩</td><td class="rd">٥٣٩</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">دولة الموحدين</span><span class="ddates">٥٢٤–٦٦٨ هـ</span><span class="dcap">العاصمة: مراكش (وإشبيلية)</span><span class="dmeta">المغرب كله والأندلس · أكبر دولة مغربية جامعة</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الحاكم</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">محمد بن تومرت «المهدي» (مؤسس الدعوة)</td><td class="ry">٥١٥–٥٢٤</td><td class="rd">٥٢٤</td></tr>
+          <tr><td class="rn">عبد المؤمن بن علي (مؤسس الدولة وموحّد المغرب)</td><td class="ry">٥٢٤–٥٥٨</td><td class="rd">٥٥٨</td></tr>
+          <tr><td class="rn">يوسف الأول أبو يعقوب</td><td class="ry">٥٥٨–٥٨٠</td><td class="rd">٥٨٠</td></tr>
+          <tr><td class="rn">يعقوب المنصور (بطل الأرَك ٥٩١، باني الكتبية وحسّان)</td><td class="ry">٥٨٠–٥٩٥</td><td class="rd">٥٩٥</td></tr>
+          <tr><td class="rn">الناصر محمد (هزيمة العِقاب ٦٠٩ بداية النهاية)</td><td class="ry">٥٩٥–٦١٠</td><td class="rd">٦١٠</td></tr>
+          <tr><td class="rn">المستنصر يوسف الثاني</td><td class="ry">٦١٠–٦٢٠</td><td class="rd">٦٢٠</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">الزنكيون ثم الأيوبيون</span><span class="ddates">٥٢١–٦٤٨ هـ</span><span class="dcap">الموصل وحلب ثم القاهرة ودمشق</span><span class="dmeta">الشام ومصر واليمن · قادة الجهاد ضد الصليبيين</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الحاكم</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">عماد الدين زنكي (فاتح الرُّها ٥٣٩)</td><td class="ry">٥٢١–٥٤١</td><td class="rd">٥٤١</td></tr>
+          <tr><td class="rn">نور الدين محمود الشهيد (موحّد الشام، الملك العادل)</td><td class="ry">٥٤١–٥٦٩</td><td class="rd">٥٦٩</td></tr>
+          <tr><td class="rn">صلاح الدين يوسف الأيوبي (حطّين وتحرير القدس ٥٨٣)</td><td class="ry">٥٦٧–٥٨٩</td><td class="rd">٥٨٩</td></tr>
+          <tr><td class="rn">العادل الأول سيف الدين (أخو صلاح الدين)</td><td class="ry">٥٩٦–٦١٥</td><td class="rd">٦١٥</td></tr>
+          <tr><td class="rn">الكامل محمد (سلّم القدس صلحاً ٦٢٦ ثم استُعيدت)</td><td class="ry">٦١٥–٦٣٥</td><td class="rd">٦٣٥</td></tr>
+          <tr><td class="rn">الصالح نجم الدين أيوب (سيد المماليك البحرية، توفي أثناء حملة لويس التاسع)</td><td class="ry">٦٣٧–٦٤٧</td><td class="rd">٦٤٧</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">الدولة الخوارزمية</span><span class="ddates">٤٩٠–٦٢٨ هـ</span><span class="dcap">العاصمة: كركانج (أورجنج)</span><span class="dmeta">خوارزم وفارس · آخر قوى المشرق قبل المغول</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الحاكم (خوارزمشاه)</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">علاء الدين تِكِش (وسّع الدولة وأنهى سلاجقة العراق)</td><td class="ry">٥٦٨–٥٩٦</td><td class="rd">٥٩٦</td></tr>
+          <tr><td class="rn">علاء الدين محمد (استفزّ جنكيز خان فكانت الكارثة)</td><td class="ry">٥٩٦–٦١٧</td><td class="rd">٦١٧</td></tr>
+          <tr><td class="rn">جلال الدين مَنكُبِرتي (المقاوم الأخير للمغول)</td><td class="ry">٦١٧–٦٢٨</td><td class="rd">٦٢٨</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <div class="minors"><b>كيانات أخرى في هذه الفترة:</b> <b>ملوك الطوائف</b> بالأندلس (٤٢٢–٤٨٣ هـ تقريباً؛ أشهرهم المعتمد بن عبّاد صاحب إشبيلية ت ٤٨٨ هـ منفياً بأغمات) · <b>الزيريون</b> بإفريقية (٣٦١–٥٤٣) و<b>الحمّاديون</b> (٤٠٥–٥٤٧) · <b>الغوريون</b> بأفغانستان والهند (٥٤٣–٦١٢؛ محمد الغوري ت ٦٠٢ هـ ممهّد سلطنة دلهي) · <b>الدولة النزارية (الحشّاشون)</b> بألَموت (٤٨٣–٦٥٤) · إمارات <b>الأرتقيين</b> و<b>الدانشمنديين</b> بالأناضول والجزيرة · <b>بنو غانية</b> بالبليار.</div>
+  </div>
+
+  <h3 class="subh"><span class="ic">✎</span> علماء العصر <span class="dmeta">(عصر الموسوعات والمدارس)</span></h3>
+  <div class="schgrid">
+    <div class="sch"><div class="sname">الدارقُطني علي بن عمر</div><div class="sdeath">ت ٣٨٥ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="قراءات">قراءات</span></div><div class="smeta"><b>بغداد</b> · إمام العلل في زمانه · <b>السنن، العلل</b></div></div>
+    <div class="sch"><div class="sname">ابن أبي زيد القيرواني</div><div class="sdeath">ت ٣٨٦ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه مالكي</span></div><div class="smeta"><b>القيروان</b> · «مالك الصغير»، عمدة المذهب بالمغرب · <b>الرسالة، النوادر والزيادات</b></div></div>
+    <div class="sch"><div class="sname">القاضي أبو بكر الباقِلّاني</div><div class="sdeath">ت ٤٠٣ هـ</div><div class="badges"><span class="bdg" data-d="عقيدة">عقيدة</span><span class="bdg" data-d="أصول">أصول</span></div><div class="smeta"><b>بغداد</b> · منظّر المدرسة الأشعرية وسيف السنة في المناظرة · <b>التمهيد، إعجاز القرآن</b></div></div>
+    <div class="sch"><div class="sname">الحاكم النيسابوري</div><div class="sdeath">ت ٤٠٥ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>نيسابور</b> · صاحب «المستدرك على الصحيحين» و«معرفة علوم الحديث»</div></div>
+    <div class="sch"><div class="sname">الشيخ المفيد محمد بن النعمان</div><div class="sdeath">ت ٤١٣ هـ</div><div class="badges"><span class="bdg" data-d="عقيدة">كلام</span><span class="bdg" data-d="فقه">فقه إمامي</span></div><div class="smeta"><b>بغداد</b> · شيخ الإمامية في العصر البويهي ومناظرهم الأشهر</div></div>
+    <div class="sch"><div class="sname">أبو نُعيم الأصبهاني</div><div class="sdeath">ت ٤٣٠ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="تصوف">تصوف</span></div><div class="smeta"><b>أصبهان</b> · <b>حلية الأولياء</b>، ديوان الزهاد والعارفين</div></div>
+    <div class="sch"><div class="sname">ابن حزم الظاهري علي بن أحمد</div><div class="sdeath">ت ٤٥٦ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه ظاهري</span><span class="bdg" data-d="أصول">أصول</span><span class="bdg" data-d="عقيدة">مِلَل</span></div><div class="smeta"><b>قرطبة</b> · إمام الظاهرية وأوسع أهل الأندلس علماً · <b>المحلّى، الفِصَل</b></div></div>
+    <div class="sch"><div class="sname">البيهقي أحمد بن الحسين</div><div class="sdeath">ت ٤٥٨ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="فقه">فقه شافعي</span></div><div class="smeta"><b>بيهق</b> · جامع نصوص المذهب الشافعي بالدليل · <b>السنن الكبرى، شعب الإيمان</b></div></div>
+    <div class="sch"><div class="sname">الخطيب البغدادي</div><div class="sdeath">ت ٤٦٣ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="تاريخ">تاريخ</span></div><div class="smeta"><b>بغداد</b> · مؤسس علوم الرواية المتأخرة · <b>تاريخ بغداد، الكفاية</b></div></div>
+    <div class="sch"><div class="sname">ابن عبد البَرّ يوسف النَّمَري</div><div class="sdeath">ت ٤٦٣ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="فقه">فقه مالكي</span></div><div class="smeta"><b>قرطبة/شاطبة</b> · حافظ المغرب · <b>التمهيد، الاستذكار، الاستيعاب</b></div></div>
+    <div class="sch"><div class="sname">إمام الحرمين الجُويني</div><div class="sdeath">ت ٤٧٨ هـ</div><div class="badges"><span class="bdg" data-d="أصول">أصول</span><span class="bdg" data-d="عقيدة">كلام</span><span class="bdg" data-d="فقه">فقه شافعي</span></div><div class="smeta"><b>نيسابور</b> · شيخ النظامية وأستاذ الغزالي · <b>البرهان، نهاية المطلب</b></div></div>
+    <div class="sch"><div class="sname">السَّرَخْسي شمس الأئمة</div><div class="sdeath">ت ٤٨٣ هـ <span class="unc" title="روايات حتى ٤٩٠">[وقيل نحو ٤٩٠]</span></div><div class="badges"><span class="bdg" data-d="فقه">فقه حنفي</span><span class="bdg" data-d="أصول">أصول</span></div><div class="smeta"><b>ما وراء النهر</b> · أملى «المبسوط» (٣٠ جزءاً) من الجُبّ سجيناً</div></div>
+    <div class="sch"><div class="sname">أبو حامد الغزالي «حجة الإسلام»</div><div class="sdeath">ت ٥٠٥ هـ</div><div class="badges"><span class="bdg" data-d="تصوف">تصوف</span><span class="bdg" data-d="أصول">أصول</span><span class="bdg" data-d="عقيدة">كلام</span><span class="bdg" data-d="فقه">فقه شافعي</span></div><div class="smeta"><b>طوس/بغداد</b> · <b>إحياء علوم الدين، المستصفى، تهافت الفلاسفة</b></div></div>
+    <div class="sch"><div class="sname">البَغَوي الحسين بن مسعود</div><div class="sdeath">ت ٥١٦ هـ</div><div class="badges"><span class="bdg" data-d="تفسير">تفسير</span><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>خراسان</b> · «محيي السنة» · <b>معالم التنزيل، شرح السنة</b></div></div>
+    <div class="sch"><div class="sname">الزمخشري محمود بن عمر</div><div class="sdeath">ت ٥٣٨ هـ</div><div class="badges"><span class="bdg" data-d="تفسير">تفسير</span></div><div class="smeta"><b>خوارزم</b> · إمام البلاغة في التفسير (على اعتزالٍ في عقيدته) · <b>الكشّاف</b></div></div>
+    <div class="sch"><div class="sname">القاضي عِياض بن موسى اليَحصُبي</div><div class="sdeath">ت ٥٤٤ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="فقه">فقه مالكي</span></div><div class="smeta"><b>سبتة/مراكش</b> · «لولا عياض ما عُرف المغرب» · <b>الشفا بتعريف حقوق المصطفى</b></div></div>
+    <div class="sch"><div class="sname">عبد القادر الجيلاني (الكيلاني)</div><div class="sdeath">ت ٥٦١ هـ</div><div class="badges"><span class="bdg" data-d="تصوف">تصوف</span><span class="bdg" data-d="فقه">فقه حنبلي</span></div><div class="smeta"><b>بغداد</b> · شيخ الطريقة القادرية، أوسع الطرق انتشاراً · <b>الغُنية، فتوح الغيب</b></div></div>
+    <div class="sch"><div class="sname">ابن عساكر علي بن الحسن</div><div class="sdeath">ت ٥٧١ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="تاريخ">تاريخ</span></div><div class="smeta"><b>دمشق</b> · محدّث الشام في زمن نور الدين · <b>تاريخ دمشق</b> (٨٠ مجلداً)</div></div>
+    <div class="sch"><div class="sname">ابن الجوزي عبد الرحمن</div><div class="sdeath">ت ٥٩٧ هـ</div><div class="badges"><span class="bdg" data-d="تفسير">تفسير</span><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="تصوف">وعظ</span></div><div class="smeta"><b>بغداد</b> · واعظ العراق وأغزر المصنفين · <b>زاد المسير، صيد الخاطر، الموضوعات</b></div></div>
+    <div class="sch"><div class="sname">فخر الدين الرازي</div><div class="sdeath">ت ٦٠٦ هـ</div><div class="badges"><span class="bdg" data-d="تفسير">تفسير</span><span class="bdg" data-d="عقيدة">كلام</span><span class="bdg" data-d="أصول">أصول</span></div><div class="smeta"><b>الري/هراة</b> · «الإمام» عند المتكلمين · <b>مفاتيح الغيب (التفسير الكبير)، المحصول</b></div></div>
+    <div class="sch"><div class="sname">ابن قُدامة المقدسي موفق الدين</div><div class="sdeath">ت ٦٢٠ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه حنبلي</span><span class="bdg" data-d="أصول">أصول</span></div><div class="smeta"><b>دمشق</b> · شيخ المذهب الحنبلي، شارك في تحرير القدس · <b>المغني، روضة الناظر</b></div></div>
+    <div class="sch"><div class="sname">سيف الدين الآمِدي</div><div class="sdeath">ت ٦٣١ هـ</div><div class="badges"><span class="bdg" data-d="أصول">أصول</span><span class="bdg" data-d="عقيدة">كلام</span></div><div class="smeta"><b>دمشق</b> · محرّر علم الأصول عند المتأخرين · <b>الإحكام في أصول الأحكام</b></div></div>
+    <div class="sch"><div class="sname">محيي الدين ابن عربي</div><div class="sdeath">ت ٦٣٨ هـ</div><div class="badges"><span class="bdg" data-d="تصوف">تصوف</span></div><div class="smeta"><b>مرسية/دمشق</b> · «الشيخ الأكبر» عند الصوفية، ومثار جدل كبير بين العلماء · <b>الفتوحات المكية، فصوص الحِكم</b></div></div>
+    <div class="sch"><div class="sname">ابن الصلاح عثمان بن عبد الرحمن</div><div class="sdeath">ت ٦٤٣ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="فقه">فقه شافعي</span></div><div class="smeta"><b>دمشق</b> · واضع «المقدمة» التي صارت دستور علوم الحديث</div></div>
+    <div class="sch"><div class="sname">زكي الدين المُنذري</div><div class="sdeath">ت ٦٥٦ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>القاهرة</b> · حافظ الديار المصرية · <b>الترغيب والترهيب، مختصر صحيح مسلم</b></div></div>
+  </div>
+</section>
+
+<!-- ================= الفترة ٥ ================= -->
+<section class="period pd5" id="p5">
+  <div class="pband">
+    <div class="num">٥</div>
+    <div>
+      <h2>ما بعد سقوط بغداد <span class="dates">(٦٥٦–٩٢٣ هـ)</span></h2>
+      <p>المماليك يوقفون المغول في عين جالوت (٦٥٨ هـ) ويحملون راية الإسلام، والمغول أنفسهم يدخلون في الدين. عصر الحواضر الجديدة: القاهرة عاصمة العلم، وسمرقند التيمورية، وفاس المرينية، وغرناطة الأخيرة، ودلهي، وممالك السودان الغربي — ونشوء الدولة العثمانية وفتح القسطنطينية (٨٥٧ هـ).</p>
+    </div>
+  </div>
+
+  <h3 class="subh"><span class="ic">◈</span> الدول والكيانات السياسية</h3>
+  <div class="dyngrid">
+    <details class="dyn">
+      <summary><span class="dname">دولة المماليك</span><span class="ddates">٦٤٨–٩٢٣ هـ</span><span class="dcap">العاصمة: القاهرة</span><span class="dmeta">مصر والشام والحجاز · أبرز ١٥ سلطاناً من نحو ٥٠</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <p class="dnote">دولتان متعاقبتان: البحرية (٦٤٨–٧٨٤) ثم البرجية الجراكسة (٧٨٤–٩٢٣). احتضنت الخلافة العباسية الرمزية بالقاهرة (٦٥٩–٩٢٣ هـ) بعد سقوط بغداد.</p>
+        <table class="rt">
+          <tr><th>السلطان</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">شجر الدرّ (سلطانة مصر أشهراً)</td><td class="ry">٦٤٨</td><td class="rd">٦٥٥</td></tr>
+          <tr><td class="rn">المعز عز الدين أيبك (أول سلاطين المماليك)</td><td class="ry">٦٤٨–٦٥٥</td><td class="rd">٦٥٥</td></tr>
+          <tr><td class="rn">المظفر سيف الدين قُطُز (بطل عين جالوت ٦٥٨)</td><td class="ry">٦٥٧–٦٥٨</td><td class="rd">٦٥٨</td></tr>
+          <tr><td class="rn">الظاهر بيبرس البندقداري (المؤسس الحقيقي للدولة)</td><td class="ry">٦٥٨–٦٧٦</td><td class="rd">٦٧٦</td></tr>
+          <tr><td class="rn">المنصور سيف الدين قلاوون (جدّ البيت القلاووني)</td><td class="ry">٦٧٨–٦٨٩</td><td class="rd">٦٨٩</td></tr>
+          <tr><td class="rn">الأشرف خليل (فاتح عكّا ٦٩٠ ومنهي الوجود الصليبي)</td><td class="ry">٦٨٩–٦٩٣</td><td class="rd">٦٩٣</td></tr>
+          <tr><td class="rn">الناصر محمد بن قلاوون (ثلاث سلطنات؛ ذروة العمران)</td><td class="ry">٦٩٣–٧٤١</td><td class="rd">٧٤١</td></tr>
+          <tr><td class="rn">الناصر حسن (صاحب المدرسة السلطانية الشهيرة)</td><td class="ry">٧٤٨–٧٦٢</td><td class="rd">٧٦٢</td></tr>
+          <tr><td class="rn">الظاهر برقوق (مؤسس الدولة البرجية)</td><td class="ry">٧٨٤–٨٠١</td><td class="rd">٨٠١</td></tr>
+          <tr><td class="rn">المؤيد شيخ</td><td class="ry">٨١٥–٨٢٤</td><td class="rd">٨٢٤</td></tr>
+          <tr><td class="rn">الأشرف برسباي (فاتح قبرص)</td><td class="ry">٨٢٥–٨٤١</td><td class="rd">٨٤١</td></tr>
+          <tr><td class="rn">الظاهر جَقمَق</td><td class="ry">٨٤٢–٨٥٧</td><td class="rd">٨٥٧</td></tr>
+          <tr><td class="rn">الأشرف قايتباي (شيخ العمارة المملوكية)</td><td class="ry">٨٧٢–٩٠١</td><td class="rd">٩٠١</td></tr>
+          <tr><td class="rn">الأشرف قانصوه الغوري (سقط في مرج دابق ٩٢٢)</td><td class="ry">٩٠٦–٩٢٢</td><td class="rd">٩٢٢</td></tr>
+          <tr><td class="rn">الأشرف طومان باي (آخر السلاطين، شنقه سليم الأول)</td><td class="ry">٩٢٢–٩٢٣</td><td class="rd">٩٢٣</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">الدولة العثمانية — النشوء والفتح</span><span class="ddates">٦٩٩–٩٢٣ هـ (تستمر)</span><span class="dcap">سوغوت ثم بورصة وأدرنة ثم القسطنطينية</span><span class="dmeta">الأناضول والبلقان · ٩ سلاطين في هذا الطور</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <p class="dnote">إمارة غازية على ثغور الروم تحوّلت إلى أعظم دول الإسلام. تُستكمل قائمة سلاطينها في الفترتين ٦ و٧.</p>
+        <table class="rt">
+          <tr><th>السلطان</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">عثمان الأول بن أرطُغرُل (المؤسس)</td><td class="ry">٦٩٩–٧٢٦</td><td class="rd">٧٢٦ <span class="unc" title="التواريخ المبكرة تقريبية">[تقريبي]</span></td></tr>
+          <tr><td class="rn">أورخان غازي (فاتح بورصة ومنظّم الجيش)</td><td class="ry">٧٢٦–٧٦١</td><td class="rd">٧٦١</td></tr>
+          <tr><td class="rn">مراد الأول (العبور إلى أوروبا؛ استُشهد في كوسوفا)</td><td class="ry">٧٦١–٧٩١</td><td class="rd">٧٩١</td></tr>
+          <tr><td class="rn">بايزيد الأول «الصاعقة» (أسره تيمور في أنقرة ٨٠٤)</td><td class="ry">٧٩١–٨٠٤</td><td class="rd">٨٠٥</td></tr>
+          <tr><td class="rn">محمد الأول چلبي (موحّد الدولة بعد الفترة)</td><td class="ry">٨١٦–٨٢٤</td><td class="rd">٨٢٤</td></tr>
+          <tr><td class="rn">مراد الثاني (بطل ڤارنا ٨٤٨)</td><td class="ry">٨٢٤–٨٥٥</td><td class="rd">٨٥٥</td></tr>
+          <tr><td class="rn">محمد الثاني الفاتح (فتح القسطنطينية ٨٥٧)</td><td class="ry">٨٥٥–٨٨٦</td><td class="rd">٨٨٦</td></tr>
+          <tr><td class="rn">بايزيد الثاني (استقبل مهجّري الأندلس)</td><td class="ry">٨٨٦–٩١٨</td><td class="rd">٩١٨</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">الإلخانيون والقبيلة الذهبية</span><span class="ddates">٦٥٤–٧٥٨ هـ تقريباً</span><span class="dcap">تبريز · سراي</span><span class="dmeta">فارس والعراق · القفجاق وروسيا · مغول أسلموا</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الحاكم</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">هولاكو (مدمّر بغداد؛ إلخان فارس)</td><td class="ry">٦٥٤–٦٦٣</td><td class="rd">٦٦٣</td></tr>
+          <tr><td class="rn">غازان محمود (أعلن إسلام الإلخانية ٦٩٤)</td><td class="ry">٦٩٤–٧٠٣</td><td class="rd">٧٠٣</td></tr>
+          <tr><td class="rn">أولجايتو محمد خُدابنده</td><td class="ry">٧٠٣–٧١٦</td><td class="rd">٧١٦</td></tr>
+          <tr><td class="rn">أبو سعيد بهادر (آخر الإلخانيين الأقوياء)</td><td class="ry">٧١٦–٧٣٦</td><td class="rd">٧٣٦</td></tr>
+          <tr><td class="rn">بَرَكة خان (القبيلة الذهبية؛ أول خان مغولي يُسلم، حليف بيبرس)</td><td class="ry">٦٥٤–٦٦٥</td><td class="rd">٦٦٥</td></tr>
+          <tr><td class="rn">أوزبك خان (أسلمت الدولة كلها في عهده)</td><td class="ry">٧١٢–٧٤١</td><td class="rd">٧٤١</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">الدولة التيمورية</span><span class="ddates">٧٧١–٩١٣ هـ</span><span class="dcap">سمرقند ثم هراة</span><span class="dmeta">ما وراء النهر وفارس · نهضة سمرقند وهراة</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الحاكم</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">تيمورلنك (الفاتح المدمّر؛ مات غازياً الصين)</td><td class="ry">٧٧١–٨٠٧</td><td class="rd">٨٠٧</td></tr>
+          <tr><td class="rn">شاهرُخ بن تيمور (عصر هراة الذهبي)</td><td class="ry">٨٠٧–٨٥٠</td><td class="rd">٨٥٠</td></tr>
+          <tr><td class="rn">أُلُغ بيك (السلطان العالم الفلكي)</td><td class="ry">٨٥٠–٨٥٣</td><td class="rd">٨٥٣</td></tr>
+          <tr><td class="rn">حسين بايقرا (آخر عظمائهم بهراة)</td><td class="ry">٨٧٣–٩١١</td><td class="rd">٩١١</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">المرينيون ثم الوطاسيون</span><span class="ddates">٦٦٨–٩٦١ هـ</span><span class="dcap">العاصمة: فاس</span><span class="dmeta">المغرب الأقصى · عصر المدارس المرينية</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الحاكم</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">أبو يوسف يعقوب بن عبد الحق (المؤسس؛ ورث الموحدين)</td><td class="ry">٦٥٦–٦٨٥</td><td class="rd">٦٨٥</td></tr>
+          <tr><td class="rn">أبو الحسن المريني «السلطان الأكحل» (وحّد المغارب مؤقتاً)</td><td class="ry">٧٣١–٧٥٢</td><td class="rd">٧٥٢</td></tr>
+          <tr><td class="rn">أبو عِنان فارس (راعي ابن بطوطة وابن خلدون)</td><td class="ry">٧٤٩–٧٥٩</td><td class="rd">٧٥٩</td></tr>
+          <tr><td class="rn">محمد الشيخ الوطاسي (مؤسس الوطاسيين)</td><td class="ry">٨٧٦–٩١٠</td><td class="rd">٩١٠ <span class="unc" title="مختلف فيها">[غير مؤكد]</span></td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">الحفصيون والزيانيون</span><span class="ddates">٦٢٥–٩٨٢ هـ</span><span class="dcap">تونس · تلمسان</span><span class="dmeta">إفريقية والمغرب الأوسط · ورثة الموحدين</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الحاكم</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">أبو زكريا يحيى الحفصي (مؤسس دولة تونس)</td><td class="ry">٦٢٥–٦٤٧</td><td class="rd">٦٤٧</td></tr>
+          <tr><td class="rn">المستنصر الحفصي (تلقّب بالخلافة؛ صدّ حملة لويس التاسع)</td><td class="ry">٦٤٧–٦٧٥</td><td class="rd">٦٧٥</td></tr>
+          <tr><td class="rn">أبو فارس عبد العزيز الحفصي (ذروة الدولة)</td><td class="ry">٧٩٦–٨٣٧</td><td class="rd">٨٣٧</td></tr>
+          <tr><td class="rn">يغمُراسن بن زيّان (مؤسس الزيانيين بتلمسان)</td><td class="ry">٦٣٣–٦٨١</td><td class="rd">٦٨١</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">مملكة غرناطة (بنو نصر)</span><span class="ddates">٦٣٥–٨٩٧ هـ</span><span class="dcap">العاصمة: غرناطة</span><span class="dmeta">آخر ممالك الأندلس · قصر الحمراء</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الحاكم</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">محمد الأول بن الأحمر (المؤسس)</td><td class="ry">٦٣٥–٦٧١</td><td class="rd">٦٧١</td></tr>
+          <tr><td class="rn">يوسف الأول (باني أبهى أجنحة الحمراء)</td><td class="ry">٧٣٣–٧٥٥</td><td class="rd">٧٥٥</td></tr>
+          <tr><td class="rn">محمد الخامس الغني بالله (عصر ابن الخطيب؛ فترتان)</td><td class="ry">٧٥٥–٧٩٣</td><td class="rd">٧٩٣</td></tr>
+          <tr><td class="rn">أبو عبد الله محمد الثاني عشر (سلّم غرناطة ٨٩٧)</td><td class="ry">٨٨٧–٨٩٧</td><td class="rd">٩٤٠ <span class="unc" title="توفي منفياً بفاس؛ السنة مختلف فيها">[غير مؤكد]</span></td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">سلطنة دلهي</span><span class="ddates">٦٠٢–٩٣٢ هـ</span><span class="dcap">العاصمة: دلهي</span><span class="dmeta">شمال الهند · خمس أسر متعاقبة</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الحاكم</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">قطب الدين أيبك (المؤسس؛ بدأ قطب منار)</td><td class="ry">٦٠٢–٦٠٧</td><td class="rd">٦٠٧</td></tr>
+          <tr><td class="rn">شمس الدين إلتُتمِش (موطّد السلطنة)</td><td class="ry">٦٠٧–٦٣٣</td><td class="rd">٦٣٣</td></tr>
+          <tr><td class="rn">السلطانة رضية الدين (أول امرأة تحكم الهند الإسلامية)</td><td class="ry">٦٣٤–٦٣٧</td><td class="rd">٦٣٨</td></tr>
+          <tr><td class="rn">علاء الدين الخِلجي (صدّ المغول وتوسّع جنوباً)</td><td class="ry">٦٩٥–٧١٥</td><td class="rd">٧١٥</td></tr>
+          <tr><td class="rn">محمد بن تُغلُق (زاره ابن بطوطة قاضياً)</td><td class="ry">٧٢٥–٧٥٢</td><td class="rd">٧٥٢</td></tr>
+          <tr><td class="rn">فيروز شاه تُغلُق (المصلح العمراني)</td><td class="ry">٧٥٢–٧٩٠</td><td class="rd">٧٩٠</td></tr>
+          <tr><td class="rn">إبراهيم اللودي (آخر السلاطين؛ قُتل أمام بابُر في پانيپت)</td><td class="ry">٩٢٣–٩٣٢</td><td class="rd">٩٣٢</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">إمبراطورية مالي وممالك السودان الغربي</span><span class="ddates">نحو ٦٣٠–٨٧٠ هـ</span><span class="dcap">نياني · تمبكتو</span><span class="dmeta">غرب إفريقيا · التواريخ تقريبية بطبيعة المصادر</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <p class="dnote">تعتمد أخبارها على الرحّالة (ابن بطوطة) والمؤرخين (ابن خلدون) وتواريخ تمبكتو المتأخرة؛ لذا فأكثر تواريخها الدقيقة <span class="unc" title="طبيعة المصادر">[غير مؤكدة]</span>.</p>
+        <table class="rt">
+          <tr><th>الحاكم</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">مانسا موسى (حجّته الأسطورية ٧٢٤ هـ أذهلت العالم)</td><td class="ry">نحو ٧١٢–٧٣٨</td><td class="rd">نحو ٧٣٨ <span class="unc" title="وقيل ٧٣٢/٧٣٣">[غير مؤكد]</span></td></tr>
+          <tr><td class="rn">مانسا سليمان (استقبل ابن بطوطة ٧٥٣)</td><td class="ry">نحو ٧٤٢–٧٦١</td><td class="rd">نحو ٧٦١ <span class="unc" title="تقريبي">[غير مؤكد]</span></td></tr>
+        </table>
+      </div>
+    </details>
+
+    <div class="minors"><b>كيانات أخرى في هذه الفترة:</b> <b>البهمنيون</b> بالدكن (٧٤٨–٩٣٤) · <b>سلطنة البنغال</b> · <b>سلطنة ملقا</b> بالملايو (نحو ٨٠٣–٩١٧، أسلم ملكها إسكندر شاه؛ أسقطها البرتغاليون) · <b>سلطنة باساي</b> بسومطرة (أول سلطنات الأرخبيل، زارها ابن بطوطة) · <b>القراقويونلو والآق قويونلو</b> بأذربيجان والعراق (أوزون حسن ت ٨٨٢ هـ) · <b>الرسوليون</b> باليمن (٦٢٦–٨٥٨، دولة العلم والعمران) · <b>سلطنة كِلوة</b> بشرق إفريقيا · <b>خانية القرم</b> (منذ نحو ٨٤٥ هـ).</div>
+  </div>
+
+  <h3 class="subh"><span class="ic">✎</span> علماء العصر <span class="dmeta">(عصر الشروح والموسوعات بالقاهرة ودمشق)</span></h3>
+  <div class="schgrid">
+    <div class="sch"><div class="sname">العز بن عبد السلام «سلطان العلماء»</div><div class="sdeath">ت ٦٦٠ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه شافعي</span><span class="bdg" data-d="أصول">أصول</span></div><div class="smeta"><b>دمشق/القاهرة</b> · بائع الأمراء وقائد فتوى الجهاد · <b>قواعد الأحكام</b></div></div>
+    <div class="sch"><div class="sname">القرطبي محمد بن أحمد</div><div class="sdeath">ت ٦٧١ هـ</div><div class="badges"><span class="bdg" data-d="تفسير">تفسير</span><span class="bdg" data-d="فقه">فقه مالكي</span></div><div class="smeta"><b>قرطبة/مصر</b> · <b>الجامع لأحكام القرآن</b>، عمدة تفاسير الأحكام</div></div>
+    <div class="sch"><div class="sname">الإمام النووي يحيى بن شرف</div><div class="sdeath">ت ٦٧٦ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه شافعي</span><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>دمشق</b> · محرّر المذهب الشافعي · <b>رياض الصالحين، الأربعون، شرح مسلم، المنهاج</b></div></div>
+    <div class="sch"><div class="sname">البيضاوي عبد الله بن عمر</div><div class="sdeath">ت ٦٨٥ هـ <span class="unc" title="وقيل ٦٩١">[وقيل ٦٩١]</span></div><div class="badges"><span class="bdg" data-d="تفسير">تفسير</span><span class="bdg" data-d="أصول">أصول</span></div><div class="smeta"><b>تبريز</b> · <b>أنوار التنزيل</b>، تفسير المدارس عبر القرون · <b>منهاج الوصول</b></div></div>
+    <div class="sch"><div class="sname">ابن دقيق العيد</div><div class="sdeath">ت ٧٠٢ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه</span><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="أصول">أصول</span></div><div class="smeta"><b>القاهرة</b> · مجتهد عصره بين المذهبين المالكي والشافعي · <b>إحكام الأحكام</b></div></div>
+    <div class="sch"><div class="sname">شيخ الإسلام ابن تيمية</div><div class="sdeath">ت ٧٢٨ هـ</div><div class="badges"><span class="bdg" data-d="عقيدة">عقيدة</span><span class="bdg" data-d="فقه">فقه حنبلي</span><span class="bdg" data-d="أصول">أصول</span></div><div class="smeta"><b>دمشق</b> · مجدد ومجاهد ومثار معارك فكرية إلى اليوم · <b>مجموع الفتاوى، درء التعارض</b></div></div>
+    <div class="sch"><div class="sname">المِزّي جمال الدين يوسف</div><div class="sdeath">ت ٧٤٢ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>دمشق</b> · حافظ العصر في الرجال · <b>تهذيب الكمال</b></div></div>
+    <div class="sch"><div class="sname">الذهبي شمس الدين محمد</div><div class="sdeath">ت ٧٤٨ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="تاريخ">تاريخ</span></div><div class="smeta"><b>دمشق</b> · مؤرخ الإسلام وناقد الرجال · <b>سير أعلام النبلاء، ميزان الاعتدال</b></div></div>
+    <div class="sch"><div class="sname">ابن قيم الجوزية</div><div class="sdeath">ت ٧٥١ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه حنبلي</span><span class="bdg" data-d="تصوف">سلوك</span><span class="bdg" data-d="أصول">أصول</span></div><div class="smeta"><b>دمشق</b> · تلميذ ابن تيمية وقلمه الأسيَل · <b>زاد المعاد, مدارج السالكين، إعلام الموقعين</b></div></div>
+    <div class="sch"><div class="sname">خليل بن إسحاق الجُندي</div><div class="sdeath">ت ٧٧٦ هـ <span class="unc" title="وقيل ٧٦٧/٧٦٩">[وقيل ٧٦٧/٧٦٩]</span></div><div class="badges"><span class="bdg" data-d="فقه">فقه مالكي</span></div><div class="smeta"><b>القاهرة</b> · صاحب «المختصر» الذي دارت عليه الفتوى المالكية شرقاً وغرباً</div></div>
+    <div class="sch"><div class="sname">ابن كثير عماد الدين إسماعيل</div><div class="sdeath">ت ٧٧٤ هـ</div><div class="badges"><span class="bdg" data-d="تفسير">تفسير</span><span class="bdg" data-d="تاريخ">تاريخ</span><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>دمشق</b> · <b>تفسير القرآن العظيم، البداية والنهاية</b></div></div>
+    <div class="sch"><div class="sname">الشاطبي أبو إسحاق إبراهيم</div><div class="sdeath">ت ٧٩٠ هـ</div><div class="badges"><span class="bdg" data-d="أصول">مقاصد</span><span class="bdg" data-d="فقه">فقه مالكي</span></div><div class="smeta"><b>غرناطة</b> · إمام المقاصد · <b>الموافقات، الاعتصام</b></div></div>
+    <div class="sch"><div class="sname">سعد الدين التفتازاني</div><div class="sdeath">ت ٧٩٢ هـ <span class="unc" title="وقيل ٧٩١/٧٩٣">[وقيل ٧٩١/٧٩٣]</span></div><div class="badges"><span class="bdg" data-d="عقيدة">كلام</span><span class="bdg" data-d="أصول">أصول</span></div><div class="smeta"><b>سمرقند</b> · عمدة المتون الدراسية قروناً · <b>شرح العقائد النسفية، التلويح</b></div></div>
+    <div class="sch"><div class="sname">ابن رجب الحنبلي</div><div class="sdeath">ت ٧٩٥ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="فقه">فقه حنبلي</span><span class="bdg" data-d="تصوف">رقائق</span></div><div class="smeta"><b>دمشق</b> · <b>جامع العلوم والحكم، فتح الباري (لم يتم)</b></div></div>
+    <div class="sch"><div class="sname">ابن الملقّن سراج الدين</div><div class="sdeath">ت ٨٠٤ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="فقه">فقه شافعي</span></div><div class="smeta"><b>القاهرة</b> · من أغزر أهل العلم تصنيفاً · <b>البدر المنير</b></div></div>
+    <div class="sch"><div class="sname">زين الدين العراقي</div><div class="sdeath">ت ٨٠٦ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>القاهرة</b> · حافظ العصر وشيخ ابن حجر · <b>ألفية الحديث، المغني عن حمل الأسفار</b></div></div>
+    <div class="sch"><div class="sname">ابن خلدون عبد الرحمن</div><div class="sdeath">ت ٨٠٨ هـ</div><div class="badges"><span class="bdg" data-d="تاريخ">تاريخ</span><span class="bdg" data-d="فقه">قضاء مالكي</span></div><div class="smeta"><b>تونس/القاهرة</b> · قاضي القضاة المالكية بمصر ومؤسس علم العمران · <b>المقدمة</b></div></div>
+    <div class="sch"><div class="sname">الشريف الجُرجاني</div><div class="sdeath">ت ٨١٦ هـ</div><div class="badges"><span class="bdg" data-d="عقيدة">كلام</span><span class="bdg" data-d="أصول">أصول</span></div><div class="smeta"><b>شيراز</b> · قرين التفتازاني ومحرر الاصطلاحات · <b>شرح المواقف، التعريفات</b></div></div>
+    <div class="sch"><div class="sname">ابن الجَزَري شمس الدين</div><div class="sdeath">ت ٨٣٣ هـ</div><div class="badges"><span class="bdg" data-d="قراءات">قراءات</span></div><div class="smeta"><b>دمشق/شيراز</b> · خاتمة محققي القراءات · <b>النشر في القراءات العشر، طيبة النشر</b></div></div>
+    <div class="sch"><div class="sname">ابن حجر العسقلاني «أمير المؤمنين في الحديث»</div><div class="sdeath">ت ٨٥٢ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="فقه">فقه شافعي</span><span class="bdg" data-d="تاريخ">تراجم</span></div><div class="smeta"><b>القاهرة</b> · <b>فتح الباري، الإصابة، تهذيب التهذيب، بلوغ المرام</b></div></div>
+    <div class="sch"><div class="sname">بدر الدين العيني</div><div class="sdeath">ت ٨٥٥ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="فقه">فقه حنفي</span></div><div class="smeta"><b>القاهرة</b> · قرين ابن حجر ومنافسه · <b>عمدة القاري شرح البخاري</b></div></div>
+    <div class="sch"><div class="sname">ابن الهُمام كمال الدين</div><div class="sdeath">ت ٨٦١ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه حنفي</span><span class="bdg" data-d="أصول">أصول</span></div><div class="smeta"><b>القاهرة</b> · محقق الحنفية المجتهد · <b>فتح القدير</b></div></div>
+    <div class="sch"><div class="sname">الجَزولي محمد بن سليمان</div><div class="sdeath">ت ٨٧٠ هـ <span class="unc" title="وقيل ٨٦٩/٨٧٢">[غير مؤكد]</span></div><div class="badges"><span class="bdg" data-d="تصوف">تصوف</span></div><div class="smeta"><b>سوس/مراكش</b> · شيخ الطريقة الجزولية وأحد رجالات مراكش السبعة · <b>دلائل الخيرات</b></div></div>
+    <div class="sch"><div class="sname">السخاوي شمس الدين محمد</div><div class="sdeath">ت ٩٠٢ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="تاريخ">تراجم</span></div><div class="smeta"><b>القاهرة/المدينة</b> · تلميذ ابن حجر ومؤرخ القرن · <b>الضوء اللامع، المقاصد الحسنة</b></div></div>
+    <div class="sch"><div class="sname">جلال الدين السيوطي</div><div class="sdeath">ت ٩١١ هـ</div><div class="badges"><span class="bdg" data-d="تفسير">تفسير</span><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="أصول">علوم القرآن</span></div><div class="smeta"><b>القاهرة</b> · أغزر علماء الإسلام تأليفاً (نحو ٦٠٠ مصنف) · <b>الإتقان، الدر المنثور، الجلالين (إتماماً)</b></div></div>
+  </div>
+</section>
+
+<!-- ================= الفترة ٦ ================= -->
+<section class="period pd6" id="p6">
+  <div class="pband">
+    <div class="num">٦</div>
+    <div>
+      <h2>الإمبراطوريات الكبرى <span class="dates">(٩٢٣–١٢١٣ هـ)</span></h2>
+      <p>ثلاث إمبراطوريات عظمى تتقاسم قلب العالم الإسلامي: العثمانيون حَمَلة الخلافة من مرج دابق إلى أبواب ڤيينا، والصفويون الذين حوّلوا فارس إلى التشيّع، ومغول الهند أصحاب تاج محل. وفي الأطراف: سعديّو المغرب وعلويّوه، وصنغاي وبرنو بالسودان، وسلطنات الأرخبيل الملايوي — حتى حملة نابليون على مصر (١٢١٣ هـ).</p>
+    </div>
+  </div>
+
+  <h3 class="subh"><span class="ic">◈</span> الدول والكيانات السياسية</h3>
+  <div class="dyngrid">
+    <details class="dyn">
+      <summary><span class="dname">الدولة العثمانية — الذروة والخلافة</span><span class="ddates">٩٢٣–١٢١٣ هـ (تستمر)</span><span class="dcap">العاصمة: القسطنطينية (إسطنبول)</span><span class="dmeta">ثلاث قارات · أبرز ١٣ سلطاناً من هذا الطور</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <p class="dnote">بعد مرج دابق والريدانية انتقلت الخلافة والحرمان الشريفان إلى آل عثمان. تُستكمل القائمة في الفترة ٧.</p>
+        <table class="rt">
+          <tr><th>السلطان</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">سليم الأول «القاطع» (ضم الشام ومصر والحجاز)</td><td class="ry">٩١٨–٩٢٦</td><td class="rd">٩٢٦</td></tr>
+          <tr><td class="rn">سليمان القانوني (أطولهم حكماً؛ ذروة الدولة)</td><td class="ry">٩٢٦–٩٧٤</td><td class="rd">٩٧٤</td></tr>
+          <tr><td class="rn">سليم الثاني (فتح قبرص)</td><td class="ry">٩٧٤–٩٨٢</td><td class="rd">٩٨٢</td></tr>
+          <tr><td class="rn">مراد الثالث</td><td class="ry">٩٨٢–١٠٠٣</td><td class="rd">١٠٠٣</td></tr>
+          <tr><td class="rn">أحمد الأول (باني الجامع الأزرق)</td><td class="ry">١٠١٢–١٠٢٦</td><td class="rd">١٠٢٦</td></tr>
+          <tr><td class="rn">مراد الرابع (استعاد بغداد من الصفويين ١٠٤٨)</td><td class="ry">١٠٣٢–١٠٤٩</td><td class="rd">١٠٤٩</td></tr>
+          <tr><td class="rn">محمد الرابع (عصر الكوپريليين؛ حصار ڤيينا الثاني ١٠٩٤)</td><td class="ry">١٠٥٨–١٠٩٩</td><td class="rd">١١٠٤</td></tr>
+          <tr><td class="rn">مصطفى الثاني (معاهدة كارلوفجة ١١١٠، أول تنازل كبير)</td><td class="ry">١١٠٦–١١١٥</td><td class="rd">١١١٥</td></tr>
+          <tr><td class="rn">أحمد الثالث (عصر الخزامى/اللاله)</td><td class="ry">١١١٥–١١٤٣</td><td class="rd">١١٤٩</td></tr>
+          <tr><td class="rn">محمود الأول</td><td class="ry">١١٤٣–١١٦٨</td><td class="rd">١١٦٨</td></tr>
+          <tr><td class="rn">مصطفى الثالث</td><td class="ry">١١٧١–١١٨٧</td><td class="rd">١١٨٧</td></tr>
+          <tr><td class="rn">عبد الحميد الأول (كارثة كوچوك قينارجه ١١٨٨)</td><td class="ry">١١٨٧–١٢٠٣</td><td class="rd">١٢٠٣</td></tr>
+          <tr><td class="rn">سليم الثالث (بدأ الإصلاح «النظام الجديد»؛ خُلع)</td><td class="ry">١٢٠٣–١٢٢٢</td><td class="rd">١٢٢٣</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">الدولة الصفوية ثم الأفشارية والزندية</span><span class="ddates">٩٠٧–١٢٠٩ هـ</span><span class="dcap">تبريز ثم قزوين ثم أصفهان · شيراز</span><span class="dmeta">فارس والقوقاز · تحويل إيران إلى التشيّع الإمامي</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الحاكم (شاه)</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">إسماعيل الأول الصفوي (المؤسس؛ هُزم في چالديران ٩٢٠)</td><td class="ry">٩٠٧–٩٣٠</td><td class="rd">٩٣٠</td></tr>
+          <tr><td class="rn">طهماسب الأول</td><td class="ry">٩٣٠–٩٨٤</td><td class="rd">٩٨٤</td></tr>
+          <tr><td class="rn">عباس الأول الكبير (ذروة الدولة؛ «أصفهان نصف العالم»)</td><td class="ry">٩٩٦–١٠٣٨</td><td class="rd">١٠٣٨</td></tr>
+          <tr><td class="rn">حسين الصفوي (سقطت أصفهان بيد الأفغان ١١٣٥ في عهده)</td><td class="ry">١١٠٥–١١٣٥</td><td class="rd">١١٤٠</td></tr>
+          <tr><td class="rn">نادر شاه الأفشاري (طرد الأفغان وغزا دلهي ١١٥٢)</td><td class="ry">١١٤٨–١١٦٠</td><td class="rd">١١٦٠</td></tr>
+          <tr><td class="rn">كريم خان الزندي (وكيل الرعايا؛ شيراز)</td><td class="ry">١١٦٣–١١٩٣</td><td class="rd">١١٩٣</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">دولة مغول الهند (آل بابُر)</span><span class="ddates">٩٣٢–١٢١٣ هـ (تستمر اسمياً)</span><span class="dcap">أگرة ودلهي ولاهور</span><span class="dmeta">شبه القارة الهندية · ٦ أباطرة عظام</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الإمبراطور (پادِشاه)</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">ظهير الدين بابُر (المؤسس؛ حفيد تيمور)</td><td class="ry">٩٣٢–٩٣٧</td><td class="rd">٩٣٧</td></tr>
+          <tr><td class="rn">همايون (فقد الملك ثم استعاده)</td><td class="ry">٩٣٧–٩٦٣</td><td class="rd">٩٦٣</td></tr>
+          <tr><td class="rn">جلال الدين أكبر (أوسعهم ملكاً؛ صاحب «الدين الإلهي» المنحرف)</td><td class="ry">٩٦٣–١٠١٤</td><td class="rd">١٠١٤</td></tr>
+          <tr><td class="rn">جهانكير</td><td class="ry">١٠١٤–١٠٣٧</td><td class="rd">١٠٣٧</td></tr>
+          <tr><td class="rn">شاه جهان (باني تاج محل)</td><td class="ry">١٠٣٧–١٠٦٨</td><td class="rd">١٠٧٦</td></tr>
+          <tr><td class="rn">أورنكزيب عالَمكير (أتقاهم؛ راعي الفتاوى الهندية)</td><td class="ry">١٠٦٨–١١١٨</td><td class="rd">١١١٨</td></tr>
+        </table>
+        <p class="dnote">بعد أورنكزيب دخلت الدولة انحداراً طويلاً تحت وطأة المَرَاتها ثم الإنجليز (خاتمتها في الفترة ٧).</p>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">السعديون ثم العلويون بالمغرب</span><span class="ddates">٩١٦–١٢١٣ هـ (يستمر العلويون)</span><span class="dcap">مراكش ثم فاس ومكناس</span><span class="dmeta">المغرب الأقصى · صدّ الإيبيريين والعثمانيين معاً</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>السلطان</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">محمد الشيخ السعدي (موحّد الدولة ومنهي الوطاسيين)</td><td class="ry">٩٤٦–٩٦٤</td><td class="rd">٩٦٤</td></tr>
+          <tr><td class="rn">عبد الملك السعدي (بطل وادي المخازن ٩٨٦)</td><td class="ry">٩٨٣–٩٨٦</td><td class="rd">٩٨٦</td></tr>
+          <tr><td class="rn">أحمد المنصور الذهبي (فاتح السودان ٩٩٩)</td><td class="ry">٩٨٦–١٠١٢</td><td class="rd">١٠١٢</td></tr>
+          <tr><td class="rn">المولى الرشيد العلوي (مؤسس الدولة العلوية)</td><td class="ry">١٠٧٥–١٠٨٢</td><td class="rd">١٠٨٢</td></tr>
+          <tr><td class="rn">المولى إسماعيل (موحّد المغرب وباني مكناس)</td><td class="ry">١٠٨٢–١١٣٩</td><td class="rd">١١٣٩</td></tr>
+          <tr><td class="rn">سيدي محمد الثالث بن عبد الله (مجدد الدولة وباني الصويرة)</td><td class="ry">١١٧١–١٢٠٤</td><td class="rd">١٢٠٤</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">صنغاي وبرنو — ممالك السودان</span><span class="ddates">نحو ٨٦٩–١٢١٣ هـ</span><span class="dcap">گاو · نغازارغامو</span><span class="dmeta">غرب إفريقيا ووسطها · عصر تمبكتو العلمي</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الحاكم</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">سُنّي علي (باني إمبراطورية صنغاي بالسيف)</td><td class="ry">٨٦٩–٨٩٨</td><td class="rd">٨٩٨ <span class="unc" title="تقريبي">[غير مؤكد]</span></td></tr>
+          <tr><td class="rn">الأسكيا محمد الأول (الحاج المصلح، راعي علماء تمبكتو)</td><td class="ry">٨٩٨–٩٣٥</td><td class="rd">٩٤٤ <span class="unc" title="تقريبي">[غير مؤكد]</span></td></tr>
+          <tr><td class="rn">إدريس ألَوما (سلطان برنو المجدد)</td><td class="ry">نحو ٩٧٨–١٠١٢</td><td class="rd">نحو ١٠١٢ <span class="unc" title="خلاف واسع في تواريخه">[غير مؤكد]</span></td></tr>
+        </table>
+        <p class="dnote">أسقطت الحملة السعدية صنغاي سنة ٩٩٩ هـ؛ واستمرت برنو حتى القرن الثالث عشر الهجري.</p>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">سلطنات الأرخبيل الملايوي</span><span class="ddates">٩٢٠–١٢١٣ هـ تقريباً</span><span class="dcap">آتشيه · ماتارام · بروناي</span><span class="dmeta">جنوب شرق آسيا · مواجهة البرتغاليين والهولنديين</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الحاكم</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">إسكندر مودا (ذروة سلطنة آتشيه بسومطرة)</td><td class="ry">١٠١٦–١٠٤٦</td><td class="rd">١٠٤٦ <span class="unc" title="تقريبي">[غير مؤكد]</span></td></tr>
+          <tr><td class="rn">صفية الدين تاج العالم (أولى سلطانات آتشيه الأربع)</td><td class="ry">١٠٥١–١٠٨٦</td><td class="rd">١٠٨٦ <span class="unc" title="تقريبي">[غير مؤكد]</span></td></tr>
+          <tr><td class="rn">السلطان أگونغ (سلطان ماتارام بجاوة؛ اعتمد التقويم الجاوي الهجري)</td><td class="ry">١٠٢٢–١٠٥٥</td><td class="rd">١٠٥٥ <span class="unc" title="تقريبي">[غير مؤكد]</span></td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">الدولة السعودية الأولى (الدرعية)</span><span class="ddates">١١٥٧–١٢٣٣ هـ</span><span class="dcap">العاصمة: الدرعية</span><span class="dmeta">نجد ثم أكثر الجزيرة · حلف الإمارة والدعوة</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الإمام</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">محمد بن سعود (المؤسس؛ حالف الشيخ محمد بن عبد الوهاب)</td><td class="ry">١١٥٧–١١٧٩</td><td class="rd">١١٧٩</td></tr>
+          <tr><td class="rn">عبد العزيز بن محمد (اغتيل بالدرعية)</td><td class="ry">١١٧٩–١٢١٨</td><td class="rd">١٢١٨</td></tr>
+          <tr><td class="rn">سعود الكبير (ضم الحرمين)</td><td class="ry">١٢١٨–١٢٢٩</td><td class="rd">١٢٢٩</td></tr>
+          <tr><td class="rn">عبد الله بن سعود (سلّم لإبراهيم باشا؛ أُعدم بإسطنبول)</td><td class="ry">١٢٢٩–١٢٣٣</td><td class="rd">١٢٣٤</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <div class="minors"><b>كيانات أخرى في هذه الفترة:</b> <b>الشيبانيون</b> بما وراء النهر (٩٠٥–١٠٠٧؛ عبد الله خان الثاني ت ١٠٠٦) ثم خانات <b>بخارى وخيوة وخوقند</b> · <b>اليعاربة ثم البوسعيد</b> بعُمان (طردوا البرتغاليين؛ أحمد بن سعيد مؤسس البوسعيد ت ١١٩٨) · <b>الأئمة القاسميون</b> باليمن (أخرجوا العثمانيين ١٠٤٥؛ المؤسس القاسم بن محمد ت ١٠٢٩) · <b>سلطنة الفونج</b> بسنّار (٩١٠–١٢٣٧ تقريباً) · <b>الحسينيون</b> بتونس (منذ ١١١٧) و<b>القرمانليون</b> بطرابلس (منذ ١١٢٣) · <b>خانية القرم</b> حتى ضمّها الروس (١١٩٧).</div>
+  </div>
+
+  <h3 class="subh"><span class="ic">✎</span> علماء العصر <span class="dmeta">(علماء الإمبراطوريات الثلاث وأطرافها)</span></h3>
+  <div class="schgrid">
+    <div class="sch"><div class="sname">زكريا الأنصاري «شيخ الإسلام»</div><div class="sdeath">ت ٩٢٦ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه شافعي</span></div><div class="smeta"><b>القاهرة</b> · عمّر مئة سنة وعليه مدار كتب الشافعية المتأخرة · <b>أسنى المطالب</b></div></div>
+    <div class="sch"><div class="sname">ابن كمال باشا</div><div class="sdeath">ت ٩٤٠ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه حنفي</span><span class="bdg" data-d="عقيدة">كلام</span></div><div class="smeta"><b>إسطنبول</b> · شيخ الإسلام العثماني «المعلم الأول»، مفتي عهد سليم وسليمان</div></div>
+    <div class="sch"><div class="sname">الحطّاب الرُّعيني</div><div class="sdeath">ت ٩٥٤ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه مالكي</span></div><div class="smeta"><b>مكة/طرابلس</b> · <b>مواهب الجليل شرح مختصر خليل</b></div></div>
+    <div class="sch"><div class="sname">عبد الوهاب الشعراني</div><div class="sdeath">ت ٩٧٣ هـ</div><div class="badges"><span class="bdg" data-d="تصوف">تصوف</span><span class="bdg" data-d="فقه">فقه</span></div><div class="smeta"><b>القاهرة</b> · صوفي مصر الأشهر في العهد العثماني · <b>الميزان الكبرى، الطبقات</b></div></div>
+    <div class="sch"><div class="sname">ابن حجر الهيتمي</div><div class="sdeath">ت ٩٧٤ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه شافعي</span></div><div class="smeta"><b>مكة</b> · مفتي الحجاز وأحد قطبي الفتوى الشافعية المتأخرة · <b>تحفة المحتاج، الزواجر</b></div></div>
+    <div class="sch"><div class="sname">المتقي الهندي علي بن حسام الدين</div><div class="sdeath">ت ٩٧٥ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>برهانپور/مكة</b> · <b>كنز العمّال</b>، أضخم موسوعات الحديث ترتيباً</div></div>
+    <div class="sch"><div class="sname">الخطيب الشربيني</div><div class="sdeath">ت ٩٧٧ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه شافعي</span><span class="bdg" data-d="تفسير">تفسير</span></div><div class="smeta"><b>القاهرة</b> · <b>مغني المحتاج، السراج المنير</b></div></div>
+    <div class="sch"><div class="sname">أبو السعود العمادي</div><div class="sdeath">ت ٩٨٢ هـ</div><div class="badges"><span class="bdg" data-d="تفسير">تفسير</span><span class="bdg" data-d="فقه">فقه حنفي</span></div><div class="smeta"><b>إسطنبول</b> · شيخ الإسلام ومفتي القانوني ثلاثين سنة · <b>إرشاد العقل السليم</b></div></div>
+    <div class="sch"><div class="sname">شمس الدين الرملي</div><div class="sdeath">ت ١٠٠٤ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه شافعي</span></div><div class="smeta"><b>القاهرة</b> · «الشافعي الصغير» · <b>نهاية المحتاج</b></div></div>
+    <div class="sch"><div class="sname">الملا علي القاري</div><div class="sdeath">ت ١٠١٤ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="فقه">فقه حنفي</span><span class="bdg" data-d="عقيدة">عقيدة</span></div><div class="smeta"><b>مكة</b> · شارح العصر · <b>مرقاة المفاتيح شرح مشكاة المصابيح</b></div></div>
+    <div class="sch"><div class="sname">عبد الرؤوف المُناوي</div><div class="sdeath">ت ١٠٣١ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="تصوف">تصوف</span></div><div class="smeta"><b>القاهرة</b> · <b>فيض القدير شرح الجامع الصغير</b></div></div>
+    <div class="sch"><div class="sname">الإمام الربّاني أحمد السرهندي</div><div class="sdeath">ت ١٠٣٤ هـ</div><div class="badges"><span class="bdg" data-d="تصوف">تصوف</span><span class="bdg" data-d="عقيدة">عقيدة</span></div><div class="smeta"><b>سرهند</b> · «مجدد الألف الثاني»؛ واجه انحرافات بلاط أكبر · <b>المكتوبات</b></div></div>
+    <div class="sch"><div class="sname">إبراهيم اللقاني</div><div class="sdeath">ت ١٠٤١ هـ</div><div class="badges"><span class="bdg" data-d="عقيدة">عقيدة</span></div><div class="smeta"><b>القاهرة</b> · ناظم <b>جوهرة التوحيد</b>، متن الأشاعرة المدرسي الأشهر</div></div>
+    <div class="sch"><div class="sname">عبد الحق المحدّث الدهلوي</div><div class="sdeath">ت ١٠٥٢ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>دلهي</b> · محيي علم الحديث في الهند · <b>لمعات التنقيح</b></div></div>
+    <div class="sch"><div class="sname">الخَرَشي محمد بن عبد الله</div><div class="sdeath">ت ١١٠١ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه مالكي</span></div><div class="smeta"><b>القاهرة</b> · أول شيوخ الأزهر · <b>شرح مختصر خليل</b></div></div>
+    <div class="sch"><div class="sname">الزُّرقاني محمد بن عبد الباقي</div><div class="sdeath">ت ١١٢٢ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="فقه">فقه مالكي</span></div><div class="smeta"><b>القاهرة</b> · خاتمة محدثي مصر المالكية · <b>شرح الموطأ، شرح المواهب اللدنية</b></div></div>
+    <div class="sch"><div class="sname">عبد الغني النابلسي</div><div class="sdeath">ت ١١٤٣ هـ</div><div class="badges"><span class="bdg" data-d="تصوف">تصوف</span><span class="bdg" data-d="فقه">فقه حنفي</span></div><div class="smeta"><b>دمشق</b> · علامة الشام الموسوعي ورحّالتها</div></div>
+    <div class="sch"><div class="sname">محمد حياة السِّندي</div><div class="sdeath">ت ١١٦٣ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>المدينة</b> · من محيي مدرسة الحديث بالحرمين؛ أثّر في تلاميذ من أقطار شتى</div></div>
+    <div class="sch"><div class="sname">شاه ولي الله الدهلوي</div><div class="sdeath">ت ١١٧٦ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="أصول">مقاصد</span><span class="bdg" data-d="إصلاح">إصلاح</span></div><div class="smeta"><b>دلهي</b> · مجدد الهند وأبو مدارسها الحديثة كلها · <b>حجة الله البالغة</b></div></div>
+    <div class="sch"><div class="sname">ابن الأمير الصنعاني</div><div class="sdeath">ت ١١٨٢ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="فقه">اجتهاد</span></div><div class="smeta"><b>صنعاء</b> · مجتهد اليمن الداعي لنبذ التقليد · <b>سبل السلام</b></div></div>
+    <div class="sch"><div class="sname">السَّفاريني محمد بن أحمد</div><div class="sdeath">ت ١١٨٨ هـ</div><div class="badges"><span class="bdg" data-d="عقيدة">عقيدة</span><span class="bdg" data-d="فقه">فقه حنبلي</span></div><div class="smeta"><b>نابلس</b> · علّامة الحنابلة بالشام · <b>لوامع الأنوار البهية</b></div></div>
+    <div class="sch"><div class="sname">أحمد الدردير</div><div class="sdeath">ت ١٢٠١ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه مالكي</span><span class="bdg" data-d="تصوف">تصوف</span></div><div class="smeta"><b>القاهرة</b> · عمدة المالكية المتأخرين · <b>الشرح الكبير والصغير</b></div></div>
+    <div class="sch"><div class="sname">مرتضى الزَّبيدي</div><div class="sdeath">ت ١٢٠٥ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="تصوف">تصوف</span></div><div class="smeta"><b>القاهرة</b> · حافظ العصر ولغويّه · <b>تاج العروس، إتحاف السادة (شرح الإحياء)</b></div></div>
+    <div class="sch"><div class="sname">محمد بن عبد الوهاب</div><div class="sdeath">ت ١٢٠٦ هـ</div><div class="badges"><span class="bdg" data-d="عقيدة">عقيدة</span><span class="bdg" data-d="إصلاح">دعوة</span></div><div class="smeta"><b>الدرعية</b> · صاحب الدعوة النجدية وحليف آل سعود؛ مثار جدل واسع · <b>كتاب التوحيد</b></div></div>
+  </div>
+</section>
+
+<!-- ================= الفترة ٧ ================= -->
+<section class="period pd7" id="p7">
+  <div class="pband">
+    <div class="num">٧</div>
+    <div>
+      <h2>العصر الحديث — التنظيمات والاستعمار ونهاية الخلافة <span class="dates">(١٢١٣–١٣٤٢ هـ)</span></h2>
+      <p>من حملة نابليون على مصر إلى إلغاء الخلافة: قرنٌ من الإصلاحات (التنظيمات)، والزحف الاستعماري على الهند والجزائر وآسيا الوسطى وإفريقيا، ودولِ الجهاد والمقاومة (صكتو، الأمير عبد القادر، شامل، المهدية، السنوسية)، وحركات الإحياء العلمي — حتى أعلنت أنقرة إلغاء الخلافة في ٣ مارس ١٩٢٤م الموافق ١٣٤٢ هـ.</p>
+    </div>
+  </div>
+
+  <h3 class="subh"><span class="ic">◈</span> الدول والكيانات السياسية</h3>
+  <div class="dyngrid">
+    <details class="dyn">
+      <summary><span class="dname">الدولة العثمانية — الطور الأخير</span><span class="ddates">١٢١٣–١٣٤٢ هـ</span><span class="dcap">العاصمة: إسطنبول</span><span class="dmeta">آخر ٨ سلاطين وخلفاء (كاملة)</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>السلطان/الخليفة</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">محمود الثاني (أبو التنظيمات؛ ألغى الإنكشارية ١٢٤١)</td><td class="ry">١٢٢٣–١٢٥٥</td><td class="rd">١٢٥٥</td></tr>
+          <tr><td class="rn">عبد المجيد الأول (خط شريف كلخانة ١٢٥٥)</td><td class="ry">١٢٥٥–١٢٧٧</td><td class="rd">١٢٧٧</td></tr>
+          <tr><td class="rn">عبد العزيز (خُلع ومات غامضاً)</td><td class="ry">١٢٧٧–١٢٩٣</td><td class="rd">١٢٩٣</td></tr>
+          <tr><td class="rn">مراد الخامس (حكم ثلاثة أشهر ثم خُلع)</td><td class="ry">١٢٩٣</td><td class="rd">١٣٢٢</td></tr>
+          <tr><td class="rn">عبد الحميد الثاني (الجامعة الإسلامية وخط الحجاز؛ خلعه الاتحاديون)</td><td class="ry">١٢٩٣–١٣٢٧</td><td class="rd">١٣٣٦</td></tr>
+          <tr><td class="rn">محمد الخامس رشاد (سلطان الحرب الكبرى وإعلان الجهاد ١٣٣٣)</td><td class="ry">١٣٢٧–١٣٣٦</td><td class="rd">١٣٣٦</td></tr>
+          <tr><td class="rn">محمد السادس وحيد الدين (آخر السلاطين؛ ألغيت السلطنة ١٣٤١)</td><td class="ry">١٣٣٦–١٣٤١</td><td class="rd">١٣٤٥</td></tr>
+          <tr><td class="rn">عبد المجيد الثاني (خليفة بلا سلطنة؛ أُلغيت الخلافة ١٣٤٢ ونُفي)</td><td class="ry">١٣٤١–١٣٤٢</td><td class="rd">١٣٦٣</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">مصر: أسرة محمد علي</span><span class="ddates">١٢٢٠–١٣٤٢ هـ (تستمر إلى ١٣٧٢)</span><span class="dcap">العاصمة: القاهرة</span><span class="dmeta">مصر والسودان · تبعية اسمية للباب العالي ثم احتلال بريطاني (١٢٩٩)</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الحاكم</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">محمد علي باشا (مؤسس مصر الحديثة)</td><td class="ry">١٢٢٠–١٢٦٤</td><td class="rd">١٢٦٥</td></tr>
+          <tr><td class="rn">إبراهيم باشا (القائد الفاتح؛ حكم أشهراً)</td><td class="ry">١٢٦٤</td><td class="rd">١٢٦٤</td></tr>
+          <tr><td class="rn">سعيد باشا (امتياز قناة السويس)</td><td class="ry">١٢٧٠–١٢٧٩</td><td class="rd">١٢٧٩</td></tr>
+          <tr><td class="rn">إسماعيل (الخديوي؛ افتتاح القناة ١٢٨٦ ثم الديون والعزل)</td><td class="ry">١٢٧٩–١٢٩٦</td><td class="rd">١٣١٢</td></tr>
+          <tr><td class="rn">توفيق (في عهده الثورة العرابية والاحتلال ١٢٩٩)</td><td class="ry">١٢٩٦–١٣٠٩</td><td class="rd">١٣٠٩</td></tr>
+          <tr><td class="rn">عباس حلمي الثاني (خلعه الإنجليز ١٣٣٣)</td><td class="ry">١٣٠٩–١٣٣٣</td><td class="rd">١٣٦٤</td></tr>
+          <tr><td class="rn">فؤاد الأول (سلطان ثم ملك ١٣٤٠)</td><td class="ry">١٣٣٦–١٣٥٥</td><td class="rd">١٣٥٥</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">الدولة القاجارية</span><span class="ddates">١٢١٠–١٣٤٤ هـ</span><span class="dcap">العاصمة: طهران</span><span class="dmeta">فارس · بين النفوذين الروسي والبريطاني</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الشاه</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">آغا محمد خان (المؤسس؛ اغتيل)</td><td class="ry">١٢١٠–١٢١١</td><td class="rd">١٢١١</td></tr>
+          <tr><td class="rn">فتح علي شاه (خسائر القوقاز أمام روسيا)</td><td class="ry">١٢١٢–١٢٥٠</td><td class="rd">١٢٥٠</td></tr>
+          <tr><td class="rn">ناصر الدين شاه (نصف قرن؛ اغتيل)</td><td class="ry">١٢٦٤–١٣١٣</td><td class="rd">١٣١٣</td></tr>
+          <tr><td class="rn">مظفر الدين شاه (وقّع دستور المشروطة ١٣٢٤)</td><td class="ry">١٣١٣–١٣٢٤</td><td class="rd">١٣٢٤</td></tr>
+          <tr><td class="rn">أحمد شاه (آخرهم؛ أسقطه رضا بهلوي ١٣٤٤)</td><td class="ry">١٣٢٧–١٣٤٤</td><td class="rd">١٣٤٨</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">الدولة العلوية بالمغرب (الطور الحديث)</span><span class="ddates">١٢١٣–١٣٤٢ هـ (مستمرة)</span><span class="dcap">فاس ومراكش</span><span class="dmeta">المغرب الأقصى · من الاستقلال إلى الحماية (١٣٣٠)</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>السلطان</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">المولى سليمان (العالم الورع)</td><td class="ry">١٢٠٧–١٢٣٨</td><td class="rd">١٢٣٨</td></tr>
+          <tr><td class="rn">عبد الرحمن بن هشام (صدمة إيسلي ١٢٦٠)</td><td class="ry">١٢٣٨–١٢٧٦</td><td class="rd">١٢٧٦</td></tr>
+          <tr><td class="rn">الحسن الأول (المصلح الجوّال)</td><td class="ry">١٢٩٠–١٣١١</td><td class="rd">١٣١١</td></tr>
+          <tr><td class="rn">عبد العزيز بن الحسن</td><td class="ry">١٣١١–١٣٢٦</td><td class="rd">١٣٦٢</td></tr>
+          <tr><td class="rn">عبد الحفيظ (وقّع الحماية ١٣٣٠ ثم تنازل)</td><td class="ry">١٣٢٦–١٣٣٠</td><td class="rd">١٣٥٦</td></tr>
+          <tr><td class="rn">يوسف بن الحسن</td><td class="ry">١٣٣٠–١٣٤٦</td><td class="rd">١٣٤٦</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">خلافة صُكتو (الفولانية)</span><span class="ddates">١٢١٩–١٣٢١ هـ</span><span class="dcap">العاصمة: صُكتو</span><span class="dmeta">بلاد الهوسا (نيجيريا والنيجر) · دولة جهاد وعلم</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الخليفة (أمير المؤمنين)</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">عثمان بن فودي (الشيخ المجاهد المؤسس)</td><td class="ry">١٢١٩–١٢٣٢</td><td class="rd">١٢٣٢</td></tr>
+          <tr><td class="rn">محمد بَلّو (ابنه؛ العالم الإداري)</td><td class="ry">١٢٣٢–١٢٥٣</td><td class="rd">١٢٥٣</td></tr>
+          <tr><td class="rn">أحمد أبو بكر عتيق ومَن بعده حتى الاحتلال البريطاني ١٣٢١</td><td class="ry">١٢٥٣–١٣٢١</td><td class="rd">—</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">دول الجهاد والمقاومة</span><span class="ddates">١٢٤٠–١٣٤٢ هـ</span><span class="dcap">معسكر · غيمري · أم درمان · الجغبوب</span><span class="dmeta">الجزائر والقوقاز والسودان وليبيا</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>القائد/الحاكم</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">الأمير عبد القادر الجزائري (دولته بغرب الجزائر؛ عالم وصوفي)</td><td class="ry">١٢٤٨–١٢٦٤</td><td class="rd">١٣٠٠</td></tr>
+          <tr><td class="rn">الإمام شامل الداغستاني (إمامة القوقاز ضد روسيا)</td><td class="ry">١٢٥٠–١٢٧٦</td><td class="rd">١٢٨٧</td></tr>
+          <tr><td class="rn">محمد أحمد المهدي (الثورة المهدية بالسودان؛ فتح الخرطوم ١٣٠٢)</td><td class="ry">١٢٩٨–١٣٠٢</td><td class="rd">١٣٠٢</td></tr>
+          <tr><td class="rn">الخليفة عبد الله التعايشي (سقطت دولته في كرري ١٣١٦)</td><td class="ry">١٣٠٢–١٣١٦</td><td class="rd">١٣١٧</td></tr>
+          <tr><td class="rn">محمد بن علي السنوسي (مؤسس الحركة السنوسية بليبيا والصحراء)</td><td class="ry">١٢٥٣–١٢٧٦</td><td class="rd">١٢٧٦</td></tr>
+          <tr><td class="rn">الحاج عمر الفوتي تال (دولته التجانية بغرب السودان)</td><td class="ry">١٢٦٨–١٢٨٠</td><td class="rd">١٢٨٠ <span class="unc" title="ظروف وفاته مختلف فيها">[غير مؤكد]</span></td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="dyn">
+      <summary><span class="dname">الدولتان السعوديتان الثانية والثالثة</span><span class="ddates">١٢٤٠–١٣٤٢ هـ (تستمر)</span><span class="dcap">الرياض</span><span class="dmeta">نجد ثم الحجاز · صراع مع آل رشيد</span><span class="chev">◀</span></summary>
+      <div class="dbody">
+        <table class="rt">
+          <tr><th>الإمام</th><th>مدة الحكم (هـ)</th><th>الوفاة (هـ)</th></tr>
+          <tr><td class="rn">تركي بن عبد الله (مؤسس الدولة الثانية)</td><td class="ry">١٢٤٠–١٢٤٩</td><td class="rd">١٢٤٩</td></tr>
+          <tr><td class="rn">فيصل بن تركي (فترتان)</td><td class="ry">١٢٤٩–١٢٨٢</td><td class="rd">١٢٨٢</td></tr>
+          <tr><td class="rn">عبد العزيز بن عبد الرحمن آل سعود (استرد الرياض ١٣١٩؛ الدولة الثالثة)</td><td class="ry">١٣١٩–١٣٧٣</td><td class="rd">١٣٧٣</td></tr>
+        </table>
+        <p class="dnote">نافستهم <b>إمارة آل رشيد</b> بحائل (١٢٥٢–١٣٤٠)؛ أشهر أمرائها محمد بن عبد الله الرشيد (ت ١٣١٥).</p>
+      </div>
+    </details>
+
+    <div class="minors"><b>كيانات أخرى في هذه الفترة:</b> <b>البايات الحسينيون</b> بتونس حتى الحماية الفرنسية (١٢٩٨) · <b>القرمانليون</b> بطرابلس حتى ١٢٥١ ثم الحكم العثماني المباشر فالغزو الإيطالي (١٣٢٩) · <b>سلطنة زنجبار</b> البوسعيدية (السيد سعيد بن سلطان ت ١٢٧٣؛ ثم الحماية البريطانية) · <b>مغول الهند</b>: نهايتهم بنفي بهادر شاه ظفر بعد ثورة ١٢٧٤ (ت ١٢٧٩ بِرَنغون) · <b>خانات بخارى وخيوة وخوقند</b> تسقط تباعاً بيد روسيا (١٢٨٥–١٢٩٣) · <b>آتشيه</b> تقاوم هولندا في حرب طويلة (من ١٢٩٠) · <b>الإمامة الزيدية</b> باليمن تستقل مجدداً بقيادة يحيى حميد الدين (١٣٣٦) · <b>ماء العينين</b> ودولته بالساقية الحمراء ضد الفرنسيين (ت ١٣٢٨).</div>
+  </div>
+
+  <h3 class="subh"><span class="ic">✎</span> علماء العصر <span class="dmeta">(علماء الإحياء والمقاومة والإصلاح)</span></h3>
+  <div class="schgrid">
+    <div class="sch"><div class="sname">عثمان بن فودي (دان فوديو)</div><div class="sdeath">ت ١٢٣٢ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه مالكي</span><span class="bdg" data-d="إصلاح">تجديد</span><span class="bdg" data-d="تصوف">تصوف</span></div><div class="smeta"><b>صكتو</b> · الشيخ المجاهد مؤسس الخلافة الفولانية · <b>إحياء السنة وإخماد البدعة</b></div></div>
+    <div class="sch"><div class="sname">شاه عبد العزيز الدهلوي</div><div class="sdeath">ت ١٢٣٩ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="تفسير">تفسير</span></div><div class="smeta"><b>دلهي</b> · ابن شاه ولي الله ووارث مدرسته؛ صاحب فتوى دار الحرب الشهيرة</div></div>
+    <div class="sch"><div class="sname">الشوكاني محمد بن علي</div><div class="sdeath">ت ١٢٥٠ هـ</div><div class="badges"><span class="bdg" data-d="فقه">اجتهاد</span><span class="bdg" data-d="تفسير">تفسير</span><span class="bdg" data-d="أصول">أصول</span></div><div class="smeta"><b>صنعاء</b> · قاضي قضاة اليمن وإمام مدرسة الدليل · <b>نيل الأوطار، فتح القدير، إرشاد الفحول</b></div></div>
+    <div class="sch"><div class="sname">ابن عابدين محمد أمين</div><div class="sdeath">ت ١٢٥٢ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه حنفي</span></div><div class="smeta"><b>دمشق</b> · خاتمة محققي الحنفية؛ عليه الفتوى إلى اليوم · <b>ردّ المحتار (حاشية ابن عابدين)</b></div></div>
+    <div class="sch"><div class="sname">محمود الآلوسي</div><div class="sdeath">ت ١٢٧٠ هـ</div><div class="badges"><span class="bdg" data-d="تفسير">تفسير</span></div><div class="smeta"><b>بغداد</b> · مفتي بغداد وصاحب آخر التفاسير الموسوعية الكبرى · <b>روح المعاني</b></div></div>
+    <div class="sch"><div class="sname">إبراهيم الباجوري</div><div class="sdeath">ت ١٢٧٦ هـ <span class="unc" title="وقيل ١٢٧٧">[وقيل ١٢٧٧]</span></div><div class="badges"><span class="bdg" data-d="عقيدة">عقيدة</span><span class="bdg" data-d="فقه">فقه شافعي</span></div><div class="smeta"><b>القاهرة</b> · شيخ الأزهر؛ حواشيه عمدة المعاهد · <b>حاشية الجوهرة</b></div></div>
+    <div class="sch"><div class="sname">محمد بن علي السنوسي</div><div class="sdeath">ت ١٢٧٦ هـ</div><div class="badges"><span class="bdg" data-d="تصوف">تصوف</span><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="إصلاح">إصلاح</span></div><div class="smeta"><b>الجغبوب</b> · مؤسس السنوسية: زوايا علم وجهاد عبر الصحراء</div></div>
+    <div class="sch"><div class="sname">الحاج عمر الفوتي تال</div><div class="sdeath">ت ١٢٨٠ هـ <span class="unc" title="ظروف وفاته مختلف فيها">[غير مؤكد]</span></div><div class="badges"><span class="bdg" data-d="تصوف">تصوف تجاني</span><span class="bdg" data-d="إصلاح">جهاد</span></div><div class="smeta"><b>غرب إفريقيا</b> · عالم مجاهد وحّد ممالك السنغال والنيجر · <b>الرِّماح</b></div></div>
+    <div class="sch"><div class="sname">محمد قاسم النانوتوي</div><div class="sdeath">ت ١٢٩٧ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="إصلاح">تعليم</span></div><div class="smeta"><b>ديوبند</b> · مؤسس دار العلوم ديوبند (١٢٨٣ هـ)، أمّ المدارس الأهلية بالهند</div></div>
+    <div class="sch"><div class="sname">محمد عليش</div><div class="sdeath">ت ١٢٩٩ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه مالكي</span></div><div class="smeta"><b>القاهرة</b> · مفتي المالكية بمصر · <b>منح الجليل</b></div></div>
+    <div class="sch"><div class="sname">الأمير عبد القادر الجزائري</div><div class="sdeath">ت ١٣٠٠ هـ</div><div class="badges"><span class="bdg" data-d="تصوف">تصوف</span><span class="bdg" data-d="إصلاح">جهاد</span></div><div class="smeta"><b>دمشق (منفاه)</b> · المجاهد العالم؛ حمى نصارى دمشق ١٢٧٧ · <b>المواقف</b></div></div>
+    <div class="sch"><div class="sname">أحمد زيني دحلان</div><div class="sdeath">ت ١٣٠٤ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه شافعي</span><span class="bdg" data-d="تاريخ">سيرة</span></div><div class="smeta"><b>مكة</b> · مفتي الشافعية بمكة وشيخ علمائها</div></div>
+    <div class="sch"><div class="sname">عبد الحي اللكنوي</div><div class="sdeath">ت ١٣٠٤ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="فقه">فقه حنفي</span></div><div class="smeta"><b>لكناو</b> · «أبو الحسنات»؛ محقق موسوعي رغم قصر عمره · <b>الرفع والتكميل</b></div></div>
+    <div class="sch"><div class="sname">صديق حسن خان القِنَّوجي</div><div class="sdeath">ت ١٣٠٧ هـ</div><div class="badges"><span class="bdg" data-d="تفسير">تفسير</span><span class="bdg" data-d="حديث">حديث</span></div><div class="smeta"><b>بهوپال</b> · أمير بهوپال العالم وناشر مدرسة أهل الحديث · <b>فتح البيان</b></div></div>
+    <div class="sch"><div class="sname">جمال الدين الأفغاني</div><div class="sdeath">ت ١٣١٤ هـ</div><div class="badges"><span class="bdg" data-d="إصلاح">إصلاح</span></div><div class="smeta"><b>إسطنبول</b> · رائد الجامعة الإسلامية ومحرّك النهضة؛ سيرته وأفكاره مثار جدل · <b>العروة الوثقى (مع عبده)</b></div></div>
+    <div class="sch"><div class="sname">النووي الجاوي (نووي بَنتَن)</div><div class="sdeath">ت ١٣١٦ هـ</div><div class="badges"><span class="bdg" data-d="تفسير">تفسير</span><span class="bdg" data-d="فقه">فقه شافعي</span></div><div class="smeta"><b>مكة</b> · «سيد علماء الحجاز» الإندونيسي؛ عمدة معاهد جاوة · <b>مراح لبيد</b></div></div>
+    <div class="sch"><div class="sname">عبد الرحمن الكواكبي</div><div class="sdeath">ت ١٣٢٠ هـ</div><div class="badges"><span class="bdg" data-d="إصلاح">إصلاح</span></div><div class="smeta"><b>حلب/القاهرة</b> · فقيه الحرية ومشخّص الداء · <b>طبائع الاستبداد، أم القرى</b></div></div>
+    <div class="sch"><div class="sname">رشيد أحمد الكنكوهي</div><div class="sdeath">ت ١٣٢٣ هـ</div><div class="badges"><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="فقه">فقه حنفي</span><span class="bdg" data-d="تصوف">تصوف</span></div><div class="smeta"><b>ديوبند</b> · ثاني مؤسسي ديوبند وإمامها الروحي</div></div>
+    <div class="sch"><div class="sname">محمد عبده</div><div class="sdeath">ت ١٣٢٣ هـ</div><div class="badges"><span class="bdg" data-d="إصلاح">إصلاح</span><span class="bdg" data-d="تفسير">تفسير</span></div><div class="smeta"><b>القاهرة</b> · مفتي الديار المصرية ومجدد الأزهر؛ مدرسته مثار أخذ وردّ · <b>رسالة التوحيد</b></div></div>
+    <div class="sch"><div class="sname">ماء العينين الشنقيطي</div><div class="sdeath">ت ١٣٢٨ هـ</div><div class="badges"><span class="bdg" data-d="تصوف">تصوف</span><span class="bdg" data-d="فقه">فقه مالكي</span><span class="bdg" data-d="إصلاح">جهاد</span></div><div class="smeta"><b>السمارة</b> · شيخ الصحراء المجاهد؛ بنى السمارة حاضرة علم</div></div>
+    <div class="sch"><div class="sname">جمال الدين القاسمي</div><div class="sdeath">ت ١٣٣٢ هـ</div><div class="badges"><span class="bdg" data-d="تفسير">تفسير</span><span class="bdg" data-d="حديث">حديث</span><span class="bdg" data-d="إصلاح">إصلاح</span></div><div class="smeta"><b>دمشق</b> · إمام الشام في الإحياء السلفي المعتدل · <b>محاسن التأويل</b></div></div>
+    <div class="sch"><div class="sname">سليم البِشري</div><div class="sdeath">ت ١٣٣٥ هـ</div><div class="badges"><span class="bdg" data-d="فقه">فقه مالكي</span><span class="bdg" data-d="عقيدة">عقيدة</span></div><div class="smeta"><b>القاهرة</b> · شيخ الأزهر مرتين، ورائد المراجعات مع علماء الشيعة</div></div>
+    <div class="sch"><div class="sname">محمود شكري الآلوسي</div><div class="sdeath">ت ١٣٤٢ هـ</div><div class="badges"><span class="bdg" data-d="تفسير">تفسير</span><span class="bdg" data-d="تاريخ">تاريخ</span><span class="bdg" data-d="إصلاح">إصلاح</span></div><div class="smeta"><b>بغداد</b> · علّامة العراق في ختام العصر · <b>بلوغ الأرب، غاية الأماني</b></div></div>
+  </div>
+</section>
+
+
+</main>
+
+<!-- ================= المنهجية ================= -->
+<footer>
+  <div class="wrap">
+    <h3>المنهجية والاصطلاح</h3>
+    <ul>
+      <li><b>التقويم:</b> جميع التواريخ بالهجري حصراً وبالأرقام المشرقية. حدود الفترات اجتهاد تنظيمي شائع بين المؤرخين لا حدود قاطعة.</li>
+      <li><b>تصنيف العلماء:</b> يُدرج العالِم في الفترة التي <b>توفي</b> فيها منعاً للتكرار، ولو امتد عطاؤه لفترتين (فكبار الصحابة المتوفَّون بعد ٤١ هـ مدرجون في الفترة الأموية مع شارة «صحابي»). الاقتصار على علوم الشريعة: القرآن وقراءاته، التفسير، الحديث، الفقه وأصوله، العقيدة والكلام، التصوف والسلوك، مع الإشارة للتاريخ والسيرة تبعاً.</li>
+      <li><b>الحكّام:</b> الدول الكبرى بقوائم كاملة أو شبه كاملة، والدول المتوسطة بأبرز حكامها، والصغرى بالإشارة في فقرة «كيانات أخرى». المدد بالسنوات الهجرية وقد تتداخل عند تعدد البيعات.</li>
+      <li><b>علامة <span class="unc">[غير مؤكد]</span>:</b> تعني اختلاف المصادر المعتبرة في التاريخ؛ وتكثر بطبيعة الحال في تواريخ إفريقيا جنوب الصحراء وجنوب شرق آسيا والعهود المبكرة، حيث الاعتماد على مصادر متأخرة أو منقولة. لم يُخترع أي تاريخ؛ وما لم يثبت أُغفل أو عُلّم.</li>
+      <li><b>حدود العمل:</b> هذا جدول مرجعي مختصر لا يغني عن كتب التراجم والتواريخ المسندة (سير أعلام النبلاء، البداية والنهاية، الأعلام للزركلي...) للتوسع والتحقيق.</li>
+    </ul>
+    <h3 style="margin-top:22px">دليل ألوان الفترات</h3>
+    <div class="legend">
+      <span><i class="dot" style="background:var(--p1)"></i> الراشدون</span>
+      <span><i class="dot" style="background:var(--p2)"></i> الأمويون</span>
+      <span><i class="dot" style="background:var(--p3)"></i> العباسيون (الوحدة)</span>
+      <span><i class="dot" style="background:var(--p4)"></i> الدول المتفرقة</span>
+      <span><i class="dot" style="background:var(--p5)"></i> ما بعد بغداد</span>
+      <span><i class="dot" style="background:var(--p6)"></i> الإمبراطوريات</span>
+      <span><i class="dot" style="background:var(--p7)"></i> العصر الحديث</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var norm=function(s){return (s||"").replace(/[أإآ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي").replace(/[\u064B-\u0652]/g,"").toLowerCase()};
+  var q=document.getElementById("q"), cnt=document.getElementById("cnt");
+  var schs=[].slice.call(document.querySelectorAll(".sch"));
+  var dyns=[].slice.call(document.querySelectorAll("details.dyn"));
+  var minors=[].slice.call(document.querySelectorAll(".minors"));
+  var active={};
+  function apply(){
+    var term=norm(q.value.trim());
+    var discs=Object.keys(active).filter(function(k){return active[k]});
+    var shown=0;
+    schs.forEach(function(el){
+      var okQ=!term||norm(el.textContent).indexOf(term)>-1;
+      var okD=!discs.length||discs.some(function(d){
+        return [].slice.call(el.querySelectorAll(".bdg")).some(function(b){return b.getAttribute("data-d")===d});
+      });
+      var show=okQ&&okD; el.classList.toggle("hide",!show); if(show)shown++;
+    });
+    dyns.forEach(function(el){
+      var okQ=!term||norm(el.textContent).indexOf(term)>-1;
+      el.classList.toggle("hide",!okQ||discs.length>0&&term==="");
+      if(discs.length>0&&!term){el.classList.remove("hide")}
+      if(term&&okQ){el.open=true}
+    });
+    minors.forEach(function(el){
+      var okQ=!term||norm(el.textContent).indexOf(term)>-1;
+      el.classList.toggle("hide",!okQ);
+    });
+    cnt.textContent=(term||discs.length)?("العلماء الظاهرون: "+shown.toLocaleString("ar-EG")):"";
+  }
+  q.addEventListener("input",apply);
+  [].slice.call(document.querySelectorAll(".fbtn[data-d]")).forEach(function(b){
+    b.addEventListener("click",function(){
+      var d=b.getAttribute("data-d"); active[d]=!active[d];
+      b.classList.toggle("on",active[d]); apply();
+    });
+  });
+  var ex=document.getElementById("expandAll"), open=false;
+  ex.addEventListener("click",function(){
+    open=!open; dyns.forEach(function(d){d.open=open});
+    ex.textContent=open?"طيّ الكل ▴":"فتح الكل ▾";
+  });
+})();
+</script>
+
+
+</body>
+</html>
